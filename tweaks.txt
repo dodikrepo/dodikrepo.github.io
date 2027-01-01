@@ -1,0 +1,100 @@
+filza|Filza File Manager|com.tigisoftware.filza64bit|Utilities|TIGI Software|Файловый менеджер с полным root-доступом.
+newterm|NewTerm 3 Beta|ws.hbang.newterm3|Terminal|HASHBANG|Мобильный терминал для iOS 15-16.
+icleaner|iCleaner Pro|com.exile90.icleanerpro|Utilities|Ivano Bilenchi|Глубокая очистка кэша и управление демонами.
+choicy|Choicy|com.opa334.choicy|System|opa334|Отключение инъекции твиков для выбранных приложений.
+crane|Crane|com.opa334.crane|Tweaks|opa334|Несколько аккаунтов и контейнеров для любого приложения.
+snowboard|SnowBoard|com.spark.snowboard|Themes|Spark|Главный движок тем для замены иконок.
+cylinder|Cylinder Reborn|com.ryannair05.cylinder|Tweaks|Ryan Nair|3D-анимации при перелистывании страниц.
+atria|Atria|me.lau.atria|Tweaks|ren7995|Настройка сетки иконок и отступов на экране.
+ampere|Ampere|com.mtac.ampere|Tweaks|MTAC|Проценты заряда внутри значка батареи.
+gesturesxv|GesturesXV|com.fiore.gesturesxv|Tweaks|fiore|Жесты навигации от современных iPhone без кнопки Home.
+ccmodules|CCModules|com.jailbreak365.safeccmodules|Control Center|jailbreak365|Дополнительные модули для Пункта управления.
+lynx2|Lynx 2|com.mtac.lynx2|Tweaks|MTAC|Комбайн с сотнями настроек всей системы iOS.
+laetus|Laetus|com.spark.laetus|Tweaks|Spark|Кастомные темы и подсветка для клавиатуры.
+copylog|CopyLog|me.tomt000.copylog|Tweaks|TomT000|Умная история буфера обмена с быстрым вызовом.
+trollstorehelper|TrollStore Helper|com.opa334.trollstorehelper|System|opa334|Утилита для установки и обновления TrollStore.
+amber|Amber|com.ps.amber|Tweaks|PoomSmart|Управление тёплым и холодным светом вспышки.
+shuffle|shuffle|com.creaturecoding.shuffle|Tweaks|CreatureSurvive|Группировка твиков и репозиториев в Настройках.
+preferenceorganizer2|PreferenceOrganizer 2|net.angelxwind.preferenceorganizer2|Tweaks|Karen|Упорядочивание разделов в Настройках.
+powerselector|PowerSelector|com.ichitaso.powerselector11|Utilities|ichitaso|Быстрый респринг и переход в Safe Mode.
+tweakcompatible|tweakCompatible|bz.jed.tweakcompatible|Utilities|jed|Проверка совместимости твиков с вашей iOS.
+appsync|AppSync Unified|net.angelxwind.appsyncunified|System|Karen|Установка неподписанных IPA-приложений.
+rocketbootstrap|RocketBootstrap|com.rpetrich.rocketbootstrap|System|Ryan Petrich|Системная библиотека для взаимодействия твиков.
+ellekit|ElleKit|ellekit|System|Evelyn|Современный инжектор твиков для rootless.
+libgcuniversal|libGcUniversal|com.mrgcgamer.libgcuniversal|System|MrGcGamer|Библиотека настроек и палитры цветов.
+alderis|Alderis Color Picker|ws.hbang.alderis|System|HASHBANG|Удобный выбор цветов в настройках твиков.
+exiwall|Exiwall|com.foxfort.exiwall|Lockscreen|FoxfortMobile|Эффект глубины обоев поверх часов на локскрине.
+aim|AIM Pro|com.ali.aimpro|Lockscreen|Ali|Кастомизация часов на экране блокировки в стиле iOS 16.
+kalm|Kalm|hi.my.name.is.ubik.kalm|Lockscreen|ubik|Минималистичные часы и погода на локскрине.
+jellyfish|Jellyfish|xyz.royalapps.jellyfish|Lockscreen|Justin Proulx|Стильные цветные часы и погода для локскрина.
+axon|Axon|me.nepeta.axon|Lockscreen|Nepeta|Компактная группировка уведомлений по иконкам.
+velvet2|Velvet 2|com.initwithframe.velvet2|Lockscreen|initWithFrame|Настройка цвета, границ и стиля уведомлений.
+lockpluspro|LockPlus Pro|com.junesiphone.lockpluspro|Lockscreen|June|Тысячи виджетов и тем для экрана блокировки.
+xenhtml|Xen HTML|com.matchstic.xenhtml|Widgets|Matchstic|Установка HTML-виджетов на рабочий стол.
+hswidgets|HSWidgets|com.dgh0st.hswidgets|Widgets|DGh0st|Добавление кастомных виджетов между иконками.
+boxy4|Boxy 4|com.irepo.boxy4|Homescreen|William Vabrinskas|Быстрая настройка расположения иконок жестами.
+springtomize5|Springtomize 5|com.sharedroutine.springtomize5|Tweaks|sharedRoutine|Полная настройка анимаций, папок и дока.
+floatingdockplus|FloatingDockPlus 15|com.p2kdev.floatingdockplus15|Homescreen|P2KDev|Плавающий док как на iPad с режимом Split View.
+primalfolder2|PrimalFolder 2|com.ichitaso.primalfolder2|Homescreen|ichitaso|Открытие папок по свайпу и отображение первой иконки.
+boldersreborn|Bolders Reborn|com.nightwind.boldersreborn|Homescreen|Nightwind|Полноэкранные и удобные папки на рабочем столе.
+badgebar|BadgeBar|com.jannikcrack.badgebar|Homescreen|JannikCrack|Замена кружков уведомлений на аккуратные полоски.
+colorbadges|ColorBadges|com.golddavid.colorbadges-new|Homescreen|David Goldman|Окрашивание значков уведомлений в цвет иконки.
+dopeconvos|DopeConvos|com.twickd.ethan-whited.dopeconvos|Messages|Ethan Whited|Полная кастомизация цветов и фонов в iMessage.
+barmoji|Barmoji|com.cpdigitaldarkroom.barmoji|Keyboard|CPDigitalDarkroom|Панель быстрого доступа к эмодзи под клавиатурой.
+dockx|DockX|com.udevs.dockx|Keyboard|udevs|Кнопки копирования, вставки и отмены на клавиатуре.
+swipeselection|SwipeSelection|com.iky1e.swipeselection|Keyboard|Kyle Howells|Перемещение курсора свайпом по клавиатуре.
+shortmoji2|Shortmoji 2|com.miro.shortmoji2|Keyboard|MiRO92|Панель инструментов и эмодзи для клавиатуры.
+snapper2|Snapper 2|com.jontelang.snapper2.packix|Utilities|Jonathan Winger Lang|Скриншот выделенной области экрана поверх окон.
+snapper3|Snapper 3|com.jontelang.snapper3|Utilities|Jonathan Winger Lang|Умные скриншоты и распознавание текста с экрана.
+activator|Activator|libactivator|System|Ryan Petrich|Назначение действий на кнопки, жесты и события.
+tetherme|TetherMe|net.tetherme.tetherme8|System|Sam Bingner|Снятие ограничений на раздачу интернета.
+cr4shed|Cr4shed|com.muirey03.cr4shed|Utilities|Muirey03|Подробные логи причин вылета приложений.
+appstoreplusplus|AppStore++|com.cokepokes.appstoreplusplus|Utilities|CokePokes|Откат приложений в App Store на старые версии.
+appsmanager|Apps Manager|com.tigisoftware.appdatamanager|Utilities|TIGI Software|Резервное копирование и сброс данных приложений.
+safariplus|Safari Plus|com.opa334.safariplus|Tweaks|opa334|Менеджер загрузок и настройки браузера Safari.
+uyou|uYou|com.miro.uyou|Media|MiRO92|Блокировка рекламы, фон и скачивание видео в YouTube.
+sponsorblock|iSponsorBlock|com.galacticdev.isponsorblock|Media|Galactic Dev|Автопропуск рекламных интеграций в YouTube.
+ytuhd|YTUHD|com.ps.ytuhd|Media|PoomSmart|Разблокировка качества 1440p и 4K в YouTube.
+returnyoutubedislike|Return YouTube Dislike|com.ps.returnyoutubedislike|Media|PoomSmart|Возвращает счётчик дизлайков в YouTube.
+spotilife|Spotilife|com.julioverne.spotilife|Media|julioverne|Отключение рекламы и снятие ограничений в Spotify.
+dlinstagram|Rocket for Instagram|me.alfhaily.rocket|Social|Majd Alfhaily|Скачивание фото/видео и просмотр историй в Instagram.
+watusi3|Watusi 3|com.fouadraheb.watusi3|Social|Fouad Raheb|Расширенная приватность и функции для WhatsApp.
+dleasy|DLEasy|me.ahmedbafkir.dleasy|Media|AhmedBafkir|Сохранение видео и фото из соцсетей в один тап.
+mitsuhforever|Mitsuha Forever|com.ryannair05.mitsuhaforever|Media|Ryan Nair|Живой аудио-эквалайзер на локскрине и в плеере.
+colorflow5|ColorFlow 5|com.golddavid.colorflow5|Media|David Goldman|Окрашивание плеера в цвета обложки трека.
+eqe|EQE|com.r333d.eqe|Media|Reed Weichler|Системный параметрический эквалайзер для наушников.
+volumepercent|VolumePercent|com.gilshahar7.volumepercent|Tweaks|gilshahar7|Отображение точных процентов громкости на ползунке.
+huddy|Huddy|com.mtac.huddy|Tweaks|MTAC|Компактный индикатор громкости и звонка.
+pencilschargingindicator|PencilChargingIndicator|com.shiftcmdk.pencilchargingindicator|Tweaks|shiftcmdk|Уведомления о зарядке в стиле Apple Pencil.
+lowbatterybanner|LowBatteryBanner|com.spark.lowbatterybanner|Tweaks|Spark|Заменяет окно 20% заряда на аккуратный баннер.
+autounlockx|AutoUnlockX|com.spark.autounlockx|Lockscreen|Spark|Мгновенная разблокировка без свайпа вверх.
+passby|PassBy|com.giorgioiavicoli.passby|Security|Giorgio Iavicoli|Автоввод пароля при подключении к домашнему Wi-Fi.
+bioprotectxs|BioProtect XS|net.limneos.bioprotectxs|Security|Elias Limneos|Защита приложений и папок по Touch ID / Face ID.
+checkl0ck|Checkl0ck|com.foxfort.checkl0ck|Security|FoxfortMobile|Работа Touch ID и пароля с checkra1n/palera1n.
+diskprobe|DiskProbe|com.creaturecoding.diskprobe|Utilities|CreatureSurvive|Анализ занятого места на диске iPhone.
+cocoatop|CocoaTop|ru.domo.cocoatop64|Utilities|Domo|Диспетчер задач и процессов iOS.
+systeminfo|System Info|xyz.xninja.systeminfo|Utilities|ARX8x|Расширенная информация о батарее и железе.
+batterylife|BatteryLife|com.rbt.batterylife|Utilities|rbt|Точная ёмкость и циклы зарядки аккумулятора.
+powercuff|Powercuff|com.rpetrich.powercuff|System|Ryan Petrich|Продвинутое энергосбережение процессора.
+cappd|Cappd|com.dpkg.cappd|System|dpkg_|Отключение лишних фоновых демонов для экономии заряда.
+noslowanimations|NoSlowAnimations|com.marcosinghof.noslowanimations|Tweaks|Marco Singhof|Ускорение всех системных анимаций iOS в 2 раза.
+relocatereborn|Relocate Reborn|me.nepeta.relocate|Utilities|Nepeta|Подмена GPS-геолокации для любого приложения.
+locsim|LocSim|com.udevsharold.locsim|Utilities|udevs|Лёгкая симуляция координат на карте.
+audiorecorderxs|AudioRecorder XS|net.limneos.audiorecorderxs|Utilities|Elias Limneos|Запись телефонных звонков и голосовых.
+callbarxs|CallBar XS|net.limneos.callbarxs|Tweaks|Elias Limneos|Компактная панель входящего вызова.
+nicebarx|NiceBarX|com.niceios.nicebarx15|Status Bar|NiceiOS|Полная кастомизация статус-бара, часов и батареи.
+waqt|Waqt|com.p2kdev.waqt|Status Bar|P2KDev|Отображение даты и секунд под часами.
+moorebarx13|MooreBarX13|net.tateu.moorebarx13|Status Bar|tateu|Иконки уведомлений прямо в статус-баре.
+hidebarx|HideBarX|com.spark.hidebarx|Tweaks|Spark|Скрытие нижней полоски Home Bar.
+saw|Saw|com.fpt.saw|Tweaks|Frozen Penguin|Убирает лишние пустые отступы внизу экрана.
+cleanhomescreen|CleanHomeScreen|xyz.royalapps.cleanhomescreen|Homescreen|Justin Proulx|Скрытие подписей иконок и точек страниц.
+dots2|Dots 2|com.ladshyam.dots2|Lockscreen|ShyamLad|Светящиеся точки уведомлений на выключенном экране.
+hyperion|Hyperion|com.spark.hyperion|Lockscreen|Spark|Always-On Display и световые индикаторы.
+lastlook|LastLook|com.anthopak.lastlook|Lockscreen|Anthopak|Плавный режим Always-On Display при блокировке.
+gradi|Gradi|com.ginsu.gradi|Media|Ginsu|Красивый градиентный плеер на экране блокировки.
+kumquat|Kumquat|com.ginsu.kumquat|Lockscreen|Ginsu|Настройка положения виджета плеера на локскрине.
+kayoko|Kayoko|com.kayoko.kayoko|Utilities|ginsudev|Бесплатный менеджер истории буфера обмена.
+dodo|Dodo|com.ginsu.dodo|Lockscreen|Ginsu|Минималистичный экран блокировки с погодой.
+ena|Ena|com.ginsu.ena|Tweaks|Ginsu|Удобное переключение режимов звука.
+zetsu|Zetsu|com.dcsyhi.zetsu|Tweaks|dcsyhi|Запуск приложений в плавающих окнах поверх экрана.
+milkyway4|MilkyWay 4|jp.akusio.milkyway4|Tweaks|akusio|Оконная многозадачность как на компьютере.

@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{340, 150}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://github.io",
+      "title": "⚠️ ВАЙБКОДИНГ-РЕПО: На свой страх и риск! Инфо: t.me/DodikRepo",
+      "package": "com.dodikrepo.rec.warning",
+      "hideShadow": false
+    }
+  ]
+}

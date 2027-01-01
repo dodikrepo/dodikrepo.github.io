@@ -1,4 +1,4 @@
-name: Build Dodikrepo 1000+
+name: Build Dodikrepo Sorted
 
 on:
   push:
@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build 1000+ Packages
+      - name: Build Sorted Packages
         run: |
           mkdir -p meta/DEBIAN
           printf "Package: com.dodikrepo.meta\nName: Dodikrepo Meta\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nSection: System\nDescription: Base package\n" > meta/DEBIAN/control
@@ -30,29 +30,37 @@ jobs:
             printf "Package: com.dodikrepo.rec.%s\nName: %s\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: %s\nFilename: ./meta.deb\nSize: %s\nSHA256: %s\nSection: %s\nDescription: %s\nAuthor: %s\n\n" "$slug" "$name" "$dep" "$SIZE" "$SHA" "$sec" "$desc" "$auth" >> Packages
           done < tweaks.txt
 
-          for u in \
-            "http://thebigboss.org" \
-            "https://github.io" \
-            "https://github.io" \
-            "https://github.io" \
-            "https://ellekit.space" \
-            "https://gitlab.io" \
+          P="Packages.bz2"
+          for h in \
+            "opa334.github.io/$P" \
+            "poomsmart.github.io/repo/$P" \
+            "dcsyhi1998.github.io/$P" \
+            "ellekit.space/$P" \
+            "p2kdev.github.io/repo/$P" \
             "https://ichitaso.com"; do
-            curl -sL "$u" | bzcat 2>/dev/null | \
+            curl -sL -A "Sileo/2.5" "https://$h" | bzcat 2>/dev/null | \
             awk -v sz="$SIZE" -v sh="$SHA" '
               BEGIN { RS=""; FS="\n"; count=0 }
               count < 1200 && !/Package: gsc\./ && !/Package: cy\+/ {
-                pkg=""; name=""; sec="Tweaks"; auth="Developer"; desc="Твик из каталога DodikRepo."
+                pkg=""; name=""; raw_sec="Tweaks"; auth="Developer"; desc="Твик из каталога DodikRepo."
                 for(i=1;i<=NF;i++) {
                   if($i ~ /^Package: /) pkg=substr($i,10)
                   else if($i ~ /^Name: /) name=substr($i,7)
-                  else if($i ~ /^Section: /) sec=substr($i,10)
+                  else if($i ~ /^Section: /) raw_sec=tolower(substr($i,10))
                   else if($i ~ /^Author: /) auth=substr($i,9)
                   else if($i ~ /^Description: /) desc=substr($i,14)
                 }
                 if(pkg != "" && !seen[pkg]++) {
                   if(name == "") name=pkg
                   count++
+                  sec="Tweaks"
+                  if(raw_sec ~ /theme|font|icon|widget|wallpaper/) sec="Themes"
+                  else if(raw_sec ~ /lock|notif|aod/) sec="Lockscreen"
+                  else if(raw_sec ~ /home|springboard|dock|folder/) sec="Homescreen"
+                  else if(raw_sec ~ /control|cc|module/) sec="Control Center"
+                  else if(raw_sec ~ /media|youtube|music|audio|video|social/) sec="Media & Social"
+                  else if(raw_sec ~ /util|sys|term|dev|lib|tool|admin|security/) sec="System & Utilities"
+
                   printf "Package: com.dodikrepo.mirror.%s\nName: %s\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: %s\nFilename: ./meta.deb\nSize: %s\nSHA256: %s\nSection: %s\nDescription: %s\nAuthor: %s\n\n", pkg, name, pkg, sz, sh, sec, desc, auth
                 }
               }
@@ -66,7 +74,5 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "bot@https://github.com"
           git add meta.deb Packages Packages.bz2
-          git commit -m "Sync 1200+ tweaks" || exit 0
+          git commit -m "Sort packages into clean categories" || exit 0
           git push
-
-

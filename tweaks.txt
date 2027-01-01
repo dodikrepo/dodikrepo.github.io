@@ -1,3 +1,4 @@
+warning|⚠️ ВНИМАНИЕ! Прочтите перед установкой|ellekit|! Внимание! Репо сделан вайбкодингом|Dodikrepo|Внимание! Этот репо был сделан почти полностью вайбкодингом, автор проблемы со стабильностью на себя не берёт, качайте всё на свой страх и риск. Список нужных репозиториев и помощь в нашем ТГК: t.me/DodikRepo
 filza|Filza File Manager|com.tigisoftware.filza64bit|Utilities|TIGI Software|Файловый менеджер с полным root-доступом.
 newterm|NewTerm 3 Beta|ws.hbang.newterm3|Terminal|HASHBANG|Мобильный терминал для iOS 15-16.
 icleaner|iCleaner Pro|com.exile90.icleanerpro|Utilities|Ivano Bilenchi|Глубокая очистка кэша и управление демонами.

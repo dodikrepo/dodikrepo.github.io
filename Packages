@@ -5,8 +5,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: ellekit
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: ! Внимание! Репо сделан вайбкодингом
 Description: Внимание! Этот репо был сделан почти полностью вайбкодингом, автор проблемы со стабильностью на себя не берёт, качайте всё на свой страх и риск. Список нужных репозиториев и помощь в нашем ТГК: t.me/DodikRepo
 Author: Dodikrepo
@@ -18,8 +18,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.tigisoftware.filza64bit
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Файловый менеджер с полным root-доступом.
 Author: TIGI Software
@@ -31,8 +31,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: ws.hbang.newterm3
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Terminal
 Description: Мобильный терминал для iOS 15-16.
 Author: HASHBANG
@@ -44,8 +44,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.exile90.icleanerpro
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Глубокая очистка кэша и управление демонами.
 Author: Ivano Bilenchi
@@ -57,8 +57,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.opa334.choicy
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Отключение инъекции твиков для выбранных приложений.
 Author: opa334
@@ -70,8 +70,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.opa334.crane
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Несколько аккаунтов и контейнеров для любого приложения.
 Author: opa334
@@ -83,8 +83,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.spark.snowboard
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Themes
 Description: Главный движок тем для замены иконок.
 Author: Spark
@@ -96,8 +96,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ryannair05.cylinder
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: 3D-анимации при перелистывании страниц.
 Author: Ryan Nair
@@ -109,8 +109,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: me.lau.atria
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Настройка сетки иконок и отступов на экране.
 Author: ren7995
@@ -122,8 +122,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.mtac.ampere
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Проценты заряда внутри значка батареи.
 Author: MTAC
@@ -135,8 +135,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.fiore.gesturesxv
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Жесты навигации от современных iPhone без кнопки Home.
 Author: fiore
@@ -148,8 +148,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.jailbreak365.safeccmodules
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Control Center
 Description: Дополнительные модули для Пункта управления.
 Author: jailbreak365
@@ -161,8 +161,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.mtac.lynx2
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Комбайн с сотнями настроек всей системы iOS.
 Author: MTAC
@@ -174,8 +174,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.spark.laetus
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Кастомные темы и подсветка для клавиатуры.
 Author: Spark
@@ -187,8 +187,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: me.tomt000.copylog
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Умная история буфера обмена с быстрым вызовом.
 Author: TomT000
@@ -200,8 +200,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.opa334.trollstorehelper
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Утилита для установки и обновления TrollStore.
 Author: opa334
@@ -213,8 +213,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ps.amber
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Управление тёплым и холодным светом вспышки.
 Author: PoomSmart
@@ -226,8 +226,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.creaturecoding.shuffle
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Группировка твиков и репозиториев в Настройках.
 Author: CreatureSurvive
@@ -239,8 +239,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: net.angelxwind.preferenceorganizer2
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Упорядочивание разделов в Настройках.
 Author: Karen
@@ -252,8 +252,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ichitaso.powerselector11
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Быстрый респринг и переход в Safe Mode.
 Author: ichitaso
@@ -265,8 +265,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: bz.jed.tweakcompatible
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Проверка совместимости твиков с вашей iOS.
 Author: jed
@@ -278,8 +278,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: net.angelxwind.appsyncunified
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Установка неподписанных IPA-приложений.
 Author: Karen
@@ -291,8 +291,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.rpetrich.rocketbootstrap
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Системная библиотека для взаимодействия твиков.
 Author: Ryan Petrich
@@ -304,8 +304,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: ellekit
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Современный инжектор твиков для rootless.
 Author: Evelyn
@@ -317,8 +317,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.mrgcgamer.libgcuniversal
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Библиотека настроек и палитры цветов.
 Author: MrGcGamer
@@ -330,8 +330,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: ws.hbang.alderis
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Удобный выбор цветов в настройках твиков.
 Author: HASHBANG
@@ -343,8 +343,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.foxfort.exiwall
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Эффект глубины обоев поверх часов на локскрине.
 Author: FoxfortMobile
@@ -356,8 +356,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ali.aimpro
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Кастомизация часов на экране блокировки в стиле iOS 16.
 Author: Ali
@@ -369,8 +369,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: hi.my.name.is.ubik.kalm
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Минималистичные часы и погода на локскрине.
 Author: ubik
@@ -382,8 +382,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: xyz.royalapps.jellyfish
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Стильные цветные часы и погода для локскрина.
 Author: Justin Proulx
@@ -395,8 +395,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: me.nepeta.axon
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Компактная группировка уведомлений по иконкам.
 Author: Nepeta
@@ -408,8 +408,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.initwithframe.velvet2
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Настройка цвета, границ и стиля уведомлений.
 Author: initWithFrame
@@ -421,8 +421,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.junesiphone.lockpluspro
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Тысячи виджетов и тем для экрана блокировки.
 Author: June
@@ -434,8 +434,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.matchstic.xenhtml
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Widgets
 Description: Установка HTML-виджетов на рабочий стол.
 Author: Matchstic
@@ -447,8 +447,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.dgh0st.hswidgets
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Widgets
 Description: Добавление кастомных виджетов между иконками.
 Author: DGh0st
@@ -460,8 +460,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.irepo.boxy4
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Homescreen
 Description: Быстрая настройка расположения иконок жестами.
 Author: William Vabrinskas
@@ -473,8 +473,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.sharedroutine.springtomize5
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Полная настройка анимаций, папок и дока.
 Author: sharedRoutine
@@ -486,8 +486,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.p2kdev.floatingdockplus15
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Homescreen
 Description: Плавающий док как на iPad с режимом Split View.
 Author: P2KDev
@@ -499,8 +499,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ichitaso.primalfolder2
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Homescreen
 Description: Открытие папок по свайпу и отображение первой иконки.
 Author: ichitaso
@@ -512,8 +512,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.nightwind.boldersreborn
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Homescreen
 Description: Полноэкранные и удобные папки на рабочем столе.
 Author: Nightwind
@@ -525,8 +525,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.jannikcrack.badgebar
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Homescreen
 Description: Замена кружков уведомлений на аккуратные полоски.
 Author: JannikCrack
@@ -538,8 +538,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.golddavid.colorbadges-new
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Homescreen
 Description: Окрашивание значков уведомлений в цвет иконки.
 Author: David Goldman
@@ -551,8 +551,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.twickd.ethan-whited.dopeconvos
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Messages
 Description: Полная кастомизация цветов и фонов в iMessage.
 Author: Ethan Whited
@@ -564,8 +564,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.cpdigitaldarkroom.barmoji
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Keyboard
 Description: Панель быстрого доступа к эмодзи под клавиатурой.
 Author: CPDigitalDarkroom
@@ -577,8 +577,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.udevs.dockx
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Keyboard
 Description: Кнопки копирования, вставки и отмены на клавиатуре.
 Author: udevs
@@ -590,8 +590,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.iky1e.swipeselection
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Keyboard
 Description: Перемещение курсора свайпом по клавиатуре.
 Author: Kyle Howells
@@ -603,8 +603,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.miro.shortmoji2
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Keyboard
 Description: Панель инструментов и эмодзи для клавиатуры.
 Author: MiRO92
@@ -616,8 +616,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.jontelang.snapper2.packix
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Скриншот выделенной области экрана поверх окон.
 Author: Jonathan Winger Lang
@@ -629,8 +629,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.jontelang.snapper3
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Умные скриншоты и распознавание текста с экрана.
 Author: Jonathan Winger Lang
@@ -642,8 +642,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: libactivator
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Назначение действий на кнопки, жесты и события.
 Author: Ryan Petrich
@@ -655,8 +655,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: net.tetherme.tetherme8
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Снятие ограничений на раздачу интернета.
 Author: Sam Bingner
@@ -668,8 +668,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.muirey03.cr4shed
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Подробные логи причин вылета приложений.
 Author: Muirey03
@@ -681,8 +681,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.cokepokes.appstoreplusplus
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Откат приложений в App Store на старые версии.
 Author: CokePokes
@@ -694,8 +694,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.tigisoftware.appdatamanager
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Резервное копирование и сброс данных приложений.
 Author: TIGI Software
@@ -707,8 +707,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.opa334.safariplus
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Менеджер загрузок и настройки браузера Safari.
 Author: opa334
@@ -720,8 +720,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.miro.uyou
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Блокировка рекламы, фон и скачивание видео в YouTube.
 Author: MiRO92
@@ -733,8 +733,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.galacticdev.isponsorblock
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Автопропуск рекламных интеграций в YouTube.
 Author: Galactic Dev
@@ -746,8 +746,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ps.ytuhd
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Разблокировка качества 1440p и 4K в YouTube.
 Author: PoomSmart
@@ -759,8 +759,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ps.returnyoutubedislike
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Возвращает счётчик дизлайков в YouTube.
 Author: PoomSmart
@@ -772,8 +772,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.julioverne.spotilife
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Отключение рекламы и снятие ограничений в Spotify.
 Author: julioverne
@@ -785,8 +785,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: me.alfhaily.rocket
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Social
 Description: Скачивание фото/видео и просмотр историй в Instagram.
 Author: Majd Alfhaily
@@ -798,8 +798,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.fouadraheb.watusi3
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Social
 Description: Расширенная приватность и функции для WhatsApp.
 Author: Fouad Raheb
@@ -811,8 +811,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: me.ahmedbafkir.dleasy
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Сохранение видео и фото из соцсетей в один тап.
 Author: AhmedBafkir
@@ -824,8 +824,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ryannair05.mitsuhaforever
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Живой аудио-эквалайзер на локскрине и в плеере.
 Author: Ryan Nair
@@ -837,8 +837,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.golddavid.colorflow5
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Окрашивание плеера в цвета обложки трека.
 Author: David Goldman
@@ -850,8 +850,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.r333d.eqe
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Системный параметрический эквалайзер для наушников.
 Author: Reed Weichler
@@ -863,8 +863,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.gilshahar7.volumepercent
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Отображение точных процентов громкости на ползунке.
 Author: gilshahar7
@@ -876,8 +876,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.mtac.huddy
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Компактный индикатор громкости и звонка.
 Author: MTAC
@@ -889,8 +889,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.shiftcmdk.pencilchargingindicator
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Уведомления о зарядке в стиле Apple Pencil.
 Author: shiftcmdk
@@ -902,8 +902,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.spark.lowbatterybanner
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Заменяет окно 20% заряда на аккуратный баннер.
 Author: Spark
@@ -915,8 +915,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.spark.autounlockx
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Мгновенная разблокировка без свайпа вверх.
 Author: Spark
@@ -928,8 +928,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.giorgioiavicoli.passby
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Security
 Description: Автоввод пароля при подключении к домашнему Wi-Fi.
 Author: Giorgio Iavicoli
@@ -941,8 +941,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: net.limneos.bioprotectxs
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Security
 Description: Защита приложений и папок по Touch ID / Face ID.
 Author: Elias Limneos
@@ -954,8 +954,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.foxfort.checkl0ck
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Security
 Description: Работа Touch ID и пароля с checkra1n/palera1n.
 Author: FoxfortMobile
@@ -967,8 +967,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.creaturecoding.diskprobe
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Анализ занятого места на диске iPhone.
 Author: CreatureSurvive
@@ -980,8 +980,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: ru.domo.cocoatop64
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Диспетчер задач и процессов iOS.
 Author: Domo
@@ -993,8 +993,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: xyz.xninja.systeminfo
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Расширенная информация о батарее и железе.
 Author: ARX8x
@@ -1006,8 +1006,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.rbt.batterylife
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Точная ёмкость и циклы зарядки аккумулятора.
 Author: rbt
@@ -1019,8 +1019,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.rpetrich.powercuff
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Продвинутое энергосбережение процессора.
 Author: Ryan Petrich
@@ -1032,8 +1032,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.dpkg.cappd
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: System
 Description: Отключение лишних фоновых демонов для экономии заряда.
 Author: dpkg_
@@ -1045,8 +1045,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.marcosinghof.noslowanimations
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Ускорение всех системных анимаций iOS в 2 раза.
 Author: Marco Singhof
@@ -1058,8 +1058,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: me.nepeta.relocate
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Подмена GPS-геолокации для любого приложения.
 Author: Nepeta
@@ -1071,8 +1071,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.udevsharold.locsim
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Лёгкая симуляция координат на карте.
 Author: udevs
@@ -1084,8 +1084,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: net.limneos.audiorecorderxs
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Запись телефонных звонков и голосовых.
 Author: Elias Limneos
@@ -1097,8 +1097,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: net.limneos.callbarxs
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Компактная панель входящего вызова.
 Author: Elias Limneos
@@ -1110,8 +1110,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.niceios.nicebarx15
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Status Bar
 Description: Полная кастомизация статус-бара, часов и батареи.
 Author: NiceiOS
@@ -1123,8 +1123,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.p2kdev.waqt
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Status Bar
 Description: Отображение даты и секунд под часами.
 Author: P2KDev
@@ -1136,8 +1136,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: net.tateu.moorebarx13
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Status Bar
 Description: Иконки уведомлений прямо в статус-баре.
 Author: tateu
@@ -1149,8 +1149,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.spark.hidebarx
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Скрытие нижней полоски Home Bar.
 Author: Spark
@@ -1162,8 +1162,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.fpt.saw
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Убирает лишние пустые отступы внизу экрана.
 Author: Frozen Penguin
@@ -1175,8 +1175,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: xyz.royalapps.cleanhomescreen
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Homescreen
 Description: Скрытие подписей иконок и точек страниц.
 Author: Justin Proulx
@@ -1188,8 +1188,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ladshyam.dots2
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Светящиеся точки уведомлений на выключенном экране.
 Author: ShyamLad
@@ -1201,8 +1201,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.spark.hyperion
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Always-On Display и световые индикаторы.
 Author: Spark
@@ -1214,8 +1214,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.anthopak.lastlook
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Плавный режим Always-On Display при блокировке.
 Author: Anthopak
@@ -1227,8 +1227,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ginsu.gradi
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Media
 Description: Красивый градиентный плеер на экране блокировки.
 Author: Ginsu
@@ -1240,8 +1240,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ginsu.kumquat
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Настройка положения виджета плеера на локскрине.
 Author: Ginsu
@@ -1253,8 +1253,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.kayoko.kayoko
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Utilities
 Description: Бесплатный менеджер истории буфера обмена.
 Author: ginsudev
@@ -1266,8 +1266,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ginsu.dodo
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Lockscreen
 Description: Минималистичный экран блокировки с погодой.
 Author: Ginsu
@@ -1279,8 +1279,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ginsu.ena
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Удобное переключение режимов звука.
 Author: Ginsu
@@ -1292,8 +1292,8 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.dcsyhi.zetsu
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Запуск приложений в плавающих окнах поверх экрана.
 Author: dcsyhi
@@ -1305,9 +1305,2856 @@ Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: jp.akusio.milkyway4
 Filename: ./meta.deb
-Size: 486
-SHA256: 1ed619e52b4bf122d025ef0778e264733912bd13ae6f451895993cc9ea1baf9e
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
 Section: Tweaks
 Description: Оконная многозадачность как на компьютере.
 Author: akusio
+
+Package: com.dodikrepo.mirror.com.opa334.altlist
+Name: AltList
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.altlist
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: A modern AppList alternative
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.cccleaner
+Name: CCCleaner
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.cccleaner
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: Cleans up modified CC system files!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.ccsupport
+Name: CCSupport
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.ccsupport
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Support tweak for CC modules!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.choicy
+Name: Choicy
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.choicy
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Advanced Tweak Configuration!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.choicyloader
+Name: ChoicyLoader
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.choicyloader
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: Hacky workaround to always load Choicy first
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.fastsafaripw
+Name: FastSafariPW
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.fastsafaripw
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: A fast way to access 1Password or LastPass!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.libsandy
+Name: libSandy
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.libsandy
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: Securely extend the sandbox of system processes and user applications
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.libundirect
+Name: libundirect
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.libundirect
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: Patchfinder and rebinder for objc_direct methods
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.nosubstitute12
+Name: NoSubstitute12
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.nosubstitute12
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Disable Substitute on a per app basis!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.notrecording
+Name: NotRecording
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.notrecording
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Spoof screen recording detection!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.powerloghelperdfix
+Name: powerlogHelperdFix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.powerloghelperdfix
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Block tweak injection into powerlogHelperd!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.safariplus
+Name: Safari Plus
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.safariplus
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Various enhancements to Safari!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.safariplussnakeoil
+Name: Safari Plus (Cepheiless)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.safariplussnakeoil
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Various enhancements to Safari!
+Author: opa334 <opa334@protonmail.com>
+
+Package: com.dodikrepo.mirror.com.opa334.timebomb
+Name: TimeBomb
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.timebomb
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Spinlock timeout with ease!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.opa334.whitepointmodule
+Name: White Point Module
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.whitepointmodule
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Control Center
+Description: Reduce White Point from Control Center!
+Author: opa334
+
+Package: com.dodikrepo.mirror.com.ps.3gunrestrictorflipswitch
+Name: 3G Unrestrictor Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.3gunrestrictorflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch for 3G Unrestrictor.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.adguardunbounded
+Name: Adguard Unbounded
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.adguardunbounded
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Over 50000 rules for Adguard app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.advancedmapenabler
+Name: Advanced Map Enabler
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.advancedmapenabler
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable Advanced Map (globe) on unsupported iOS 15 devices
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.amber
+Name: Amber
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.amber
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Amber-ify your LED torch.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ambercctoggle
+Name: Amber CC Toggle
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ambercctoggle
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Control Center toggle for Amber tweak.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.amberflipswitch
+Name: Amber Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.amberflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for Amber.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.anysuggestemojiim
+Name: AnySuggestEmoji (iMessages)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.anysuggestemojiim
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Tap-to-emoji on any keyboard on iMessages.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.anywherepredict
+Name: AnywherePredict
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.anywherepredict
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Predictive keyboard anywhere.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.anywherewidgetsforipad
+Name: Anywhere Widgets for iPad
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.anywherewidgetsforipad
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Allow widgets to be on home screen on iPad.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.appcolorclose
+Name: AppColorClose (iOS 12+)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.appcolorclose
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Tint app close box based on app icon color.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.applebtdeviceessupport
+Name: Apple BT Devices Support
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.applebtdeviceessupport
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable discovery and connection to Apple Bluetooth devices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.apppad
+Name: AppPad
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.apppad
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Full screen, Split and Slideover for every app on iPad.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.appphone
+Name: AppPhone
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.appphone
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Runs apps in iPhone mode on iPad.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.assistivetouchflipswitch
+Name: Assistive Touch Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.assistivetouchflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for Assistive Touch.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.backgroundapprefreshflipswitch
+Name: Background App Refresh Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.backgroundapprefreshflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for Background App Refresh.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.backupdfix
+Name: backupd_fix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.backupdfix
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Fix backupd not working on Xina jailbreak.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.backupdfix10
+Name: backupd_fix Legacy
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.backupdfix10
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Prevent backupd from crashing on iOS 10 and lower.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.batteryhealthenabler
+Name: Battery Health Enabler
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.batteryhealthenabler
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable Battery Health on unsupported devices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.batterypercentageenabler
+Name: Battery Percentage Enabler
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.batterypercentageenabler
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable Battery Percentage on iPod touch 6 running iOS 11 - 12.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.bigmoji
+Name: Bigmoji
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.bigmoji
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Bigger emoji for iMessages
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.blobmojiefm
+Name: Blobmoji Unicode 17.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.blobmojiefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 17.0 Google Blobmoji (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.blockemall
+Name: BlockEmAll
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.blockemall
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: No 50,000 entries limit for Safari content blockers.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.blurrybadges
+Name: BlurryBadges (iOS 13+)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.blurrybadges
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Colored blur for SpringBoard icon badges.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.boldtextflipswitch
+Name: Bold Text Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.boldtextflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch for Bold Text
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.cahighfps
+Name: CAHighFPS
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.cahighfps
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Make CoreAnimation apps use the highest available FPS.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.calleridfs
+Name: Caller ID Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.calleridfs
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Toggle for Caller ID.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.camelapsedplus
+Name: CamElapsed+
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.camelapsedplus
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Add sub-seconds to an elapsed time when recording a video in iOS Camera app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.cameragridflipswitch
+Name: Camera Grid Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.cameragridflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for camera grid.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.cameramodes
+Name: CameraModes
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.cameramodes
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Specify available camera modes.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.camswitchdown
+Name: CamSwitchDown
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.camswitchdown
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: iOS 10 Flip button <-> Filter button swap.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ccmultitaskinggestures
+Name: CCMultitaskingGestures
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ccmultitaskinggestures
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Control Center
+Description: CC module for Multitasking Gestures feature.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.cconandoff
+Name: CC On & Off
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.cconandoff
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Toggle Wi-Fi and Bluetooth On/Off from Control Center (iOS 11+)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ccscalebt
+Name: CCScaleBT
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ccscalebt
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Scale Control Center bottom shelf
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.changevolwithbuttonflipswitch
+Name: Change Vol With Buttons Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.changevolwithbuttonflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch for volume change with buttons
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.chatgptweblegacycompat
+Name: ChatGPTWebLegacyCompat
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.chatgptweblegacycompat
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Makes ChatGPT website functional on iOS 15.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.coreroutine14-17fix
+Name: CoreRoutine 14-17 Fix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.coreroutine14-17fix
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Prevents routined crashes during Location Services data restore on iOS 14 through 17.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.customsecheaders
+Name: Custom Sec Headers
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.customsecheaders
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Custom Sec-Fetch headers rules for Polyfills
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.cyarchfix
+Name: cyarchfix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.cyarchfix
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Hide *-arm64(e) packages from Cydia.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.dualcaptureenabler
+Name: Dual Capture Enabler
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.dualcaptureenabler
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enables Dual Capture video on iOS 26 and later.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.efmfontdl
+Name: EFM Font Downloader
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.efmfontdl
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Shell script to download emoji font for EFM.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.efmfontdl-insecure
+Name: EFM Font Downloader (Insecure)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.efmfontdl-insecure
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Shell script to download emoji font for EFM (Skip certificate check on download).
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.efmfontsetter
+Name: EFM Font Setter
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.efmfontsetter
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: Apply AppleColorEmoji EFM font with a shell script.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emodeji
+Name: EModeji
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emodeji
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Emoji on camera modes.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiattributes
+Name: EmojiAttributes
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiattributes
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Various under-the-hood fixes for emoji display.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojidarkstyle
+Name: EmojiDarkStyle
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojidarkstyle
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: iOS 10.2+ dark emoji icons.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojifontefm
+Name: AppleColorEmoji Unicode 17.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojifontefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 17.0 AppleColorEmoji font (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojifontflipefm
+Name: AppleColorEmoji Unicode 17.0 HD Flip (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojifontflipefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 17.0 AppleColorEmoji font HD Flip (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojifonthdefm
+Name: AppleColorEmoji Unicode 17.0 HD (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojifonthdefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 17.0 AppleColorEmoji font HD (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojifontlqefm
+Name: AppleColorEmoji Low Quality (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojifontlqefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: AppleColorEmoji font but low quality (Unicode 17.0) (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojifontmanager
+Name: EmojiFontManager
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojifontmanager
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Emoji font override and management.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojifontpxefm
+Name: AppleColorEmoji Pixellated (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojifontpxefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: AppleColorEmoji font with pixellated effect (Unicode 17.0) (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojilayout
+Name: EmojiLayout
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojilayout
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Layout the emoji keyboard.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojilibrary
+Name: EmojiLibrary
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojilibrary
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: Master library for PoomSmart's emoji tweaks.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojilocalization
+Name: EmojiLocalization
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojilocalization
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Latest localization for emoji keyboard.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiport10resources
+Name: EmojiPort Resources (iOS 10+)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiport10resources
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Latest emoji localization and metadata for iOS 10+
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiport10resources-assets16
+Name: EmojiPort Resources — iOS 16 Assets
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiport10resources-assets16
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: CFBurstTrie keyword index files for iOS 16 and earlier
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiport10resources-assets17
+Name: EmojiPort Resources — iOS 17+ Assets
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiport10resources-assets17
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Marisa LOUDS trie keyword index files for iOS 17+
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiport10resources-indexes
+Name: EmojiPort Resources (iOS 12+ Indexes)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiport10resources-indexes
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Search indexes and speech strings for iOS 12+
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiportalpha
+Name: EmojiPort (iOS 5.1)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiportalpha
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Latest emojis for iOS 5.1
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiportlegacy
+Name: EmojiPort (iOS 6.0-8.2)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiportlegacy
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Latest emojis for iOS 6.0-8.2
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiportpe
+Name: EmojiPort (iOS 12.0-17.3)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiportpe
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Latest emojis for iOS 12.0-17.3
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiportps
+Name: EmojiPort (iOS 8.3-9.3)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiportps
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Latest emojis for iOS 8.3-9.3
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiportwt
+Name: EmojiPort (iOS 10.0-11.4)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiportwt
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Latest emojis for iOS 10.0-11.4
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojiresources
+Name: EmojiResources
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojiresources
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Latest emoji category icons.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.emojisearchforipad
+Name: Emoji Search for iPad
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.emojisearchforipad
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable emoji search on iPadOS 14.0 - 14.4
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.expandedclassicscreen
+Name: ExpandedClassicScreen
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.expandedclassicscreen
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Use 414x736 (iPhone 6s+) resolution for classic apps.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.expandlesscamcontrols
+Name: ExpandlessCamControls
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.expandlesscamcontrols
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Adjusting Flash/HDR/Timer has never been easier.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.fbemojiefm
+Name: Facebook Emoji Unicode 15.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.fbemojiefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 15.0 Facebook Emoji (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.flashorama
+Name: Flashorama
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.flashorama
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Toggle flashlight LEDs while taking panorama.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.flexibleflipswitch
+Name: FLEXible Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.flexibleflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch for FLEXible.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.fluentuicolorefm
+Name: FluentUI Color Unicode 15.1 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.fluentuicolorefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 15.1 FluentUI Color Emoji (Windows 11) (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.fluentuiflatefm
+Name: FluentUI Flat Unicode 15.1 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.fluentuiflatefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 15.1 FluentUI Flat Emoji (Windows 11) (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.forceinpicture
+Name: ForceInPicture
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.forceinpicture
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: "Programmatically" enable picture in picture feature.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.frontmostapp
+Name: FrontMostApp
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.frontmostapp
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Restores -[SpringBoard _accessibilityFrontMostApplication] on iOS 27 and later.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.gboardall
+Name: GboardAll
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.gboardall
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Allow unsupported emojis to show on Gboard keyboard.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.githublegacyfix
+Name: GitHub Legacy Fix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.githublegacyfix
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Fixes up GraphQL fields to make old GitHub iOS app work again.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.githubweblegacycompat
+Name: GitHubWebLegacyCompat
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.githubweblegacycompat
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Makes GitHub website more accessible on iOS < 16.4
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.grayscaleflipswitch
+Name: Grayscale Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.grayscaleflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for grayscale mode.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.hdavatar
+Name: HD Avatar
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.hdavatar
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Double the size of Animoji/Memoji stickers.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.highgraphics
+Name: HighGraphics
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.highgraphics
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Best UIKit graphics for older devices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.igclassiclayout
+Name: IGClassicLayout
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.igclassiclayout
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Compose and Likes at bottom, the rest at above.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.igetmorechoices
+Name: IGetMoreChoices
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.igetmorechoices
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: More than 4 choices for IG Quiz.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.igotallemojis
+Name: IGotAllEmojis
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.igotallemojis
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Ensure you have latest emojis on Facebook and Instagram.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.igotnosecret
+Name: IGotNoSecret
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.igotnosecret
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Unblur the Instagram stories that need messaging first to reveal.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.injectionfoundation
+Name: Injection Foundation
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.injectionfoundation
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Inject UIKit tweaks into Foundation apps.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.internalphotos
+Name: InternalPhotos
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.internalphotos
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enables hidden Photos internal settings.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.joypixelsdecalefm
+Name: JoyPixels Decal Unicode 16.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.joypixelsdecalefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 16.0 JoyPixels 10 Emoji (with Decal) (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.joypixelsefm
+Name: JoyPixels Unicode 16.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.joypixelsefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 16.0 JoyPixels 10 Emoji (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.keyboardflipswitchs
+Name: Keyboard Flipswitchs
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.keyboardflipswitchs
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for Keyboard settings.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.latesttranslate
+Name: LatestTranslate
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.latesttranslate
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Make Apple's Translate app support all languages to date.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.letmeblock
+Name: LetMeBlock
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.letmeblock
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Make mDNSResponder care more about /etc/hosts
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.letmeswitch
+Name: LetMeSwitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.letmeswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Keyboard choosing from 3rd-party keyboard.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.linebreakliberator
+Name: LineBreakLiberator
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.linebreakliberator
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Safari Quick Search results without truncation.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.lpmenabler
+Name: LPM Enabler
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.lpmenabler
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enables Low Power Mode natively on unsupported iPad and iPod devices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.mywifs
+Name: MyWi Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.mywifs
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch for MyWi, all three types
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.noaneemojisticker
+Name: NoANEEmojiSticker
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.noaneemojisticker
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Fix drag-and-drop emoji sticker feature for A10/A10X devices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.noswiftatruntime
+Name: NoSwiftAtRuntime
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.noswiftatruntime
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Avoids crashing when inspecting runtime on apps with incompatible Swift classes on older iOS versions.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.notoemoji3defm
+Name: Noto Color Emoji 3D Unicode 17.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.notoemoji3defm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 17.0 Google Noto Color Emoji 3D (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.notoemojicursedefm
+Name: Noto Color Emoji Cursed Unicode 15.1 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.notoemojicursedefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 15.1 Google Noto Color Emoji Cursed (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.notoemojiefm
+Name: Noto Color Emoji Unicode 17.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.notoemojiefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 17.0 Google Noto Color Emoji (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.nottodayhomescreensidebar
+Name: NotTodayHomeScreenSideBar
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.nottodayhomescreensidebar
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Prevent Today View sidebar from being pinned on iPad homescreen.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.noytmpremium
+Name: NoYTMPremium
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.noytmpremium
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Removes YouTube Music Premium upsell elements.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.noytpremium
+Name: NoYTPremium
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.noytpremium
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Removes YouTube Premium upsells.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.oneuiefm
+Name: Samsung One UI 9.0 Unicode 17.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.oneuiefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Samsung One UI 9.0 Emoji (Unicode 17.0) (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.openmojiefm
+Name: OpenMoji Unicode 17.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.openmojiefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Unicode 17.0 OpenMoji Emoji (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.padgrid
+Name: PadGrid
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.padgrid
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Increase home screen icon grid size for iPad.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.pearltracking
+Name: PearlTracking
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.pearltracking
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Move the mouse cursor with your face.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.pencilpro
+Name: Pencil Pro
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.pencilpro
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Apple Pencil can do better.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.polyfills
+Name: Polyfills
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.polyfills
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Injects JavaScript Polyfills to iOS web views.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.polyfillscc
+Name: Polyfills CC Toggle
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.polyfillscc
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Control Center toggle for Polyfills tweak.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.polyfillsdebug
+Name: Debug (Polyfills)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.polyfillsdebug
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Prints browser console logs directly to the web page.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.polyfillsregexp
+Name: RegExp Lookbehind/Indices (Polyfills)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.polyfillsregexp
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Polyfills for RegExp lookbehind assertions (iOS < 16.4) and indices (iOS < 15.0) in JavaScript.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.poweroptionfs
+Name: Power Option FS
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.poweroptionfs
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Toggle for power actions, with confirmation
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.predictivekeyboardflipswitch
+Name: Predictive Keyboard Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.predictivekeyboardflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for Predictive Keyboard.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.quadhighcurrent
+Name: QuadHighCurrent
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.quadhighcurrent
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Utilize "high current" for Quad-LEDs devices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.quicknotesenabler
+Name: Quick Notes Enabler
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.quicknotesenabler
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable Quick Notes on unsupported iPadOS 15 devices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.raisetowakeflipswitch
+Name: Raise To Wake Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.raisetowakeflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for Raise To Wake.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.recordntorch
+Name: Record 'n' Torch (iOS 11+)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.recordntorch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Toggles flashlight LEDs while recording video.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.recordpause
+Name: RecordPause
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.recordpause
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Pause/resume video recording.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.reducemotionflipswitch
+Name: Reduce Motion Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.reducemotionflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for Reduce Motion.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.reducetransparencyflipswitch
+Name: Reduce Transparency Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.reducetransparencyflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for Reduce Transparency.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.replaykitmax
+Name: ReplayKit Max
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.replaykitmax
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Record screen without resolution cap.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.sfsymbols
+Name: SFSymbols
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.sfsymbols
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Backports latest SF Symbols to older iOS versions.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.sfsymbolsassets
+Name: SFSymbols Assets
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.sfsymbolsassets
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: SF Symbols from the latest iOS version.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.sixtyfps
+Name: 60fps
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.sixtyfps
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: 60 fps capture support for legacy camera.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.slicesflipswitch
+Name: Slices Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.slicesflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch for Slices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.smarttapflipswitch
+Name: SmartTap Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.smarttapflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch for SmartTap.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.smoothcursor
+Name: SmoothCursor
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.smoothcursor
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Office 2013-styled cursor animation.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.smoothkb
+Name: SmoothKB
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.smoothkb
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Fade animation across keyboard typing.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.smsgroupname
+Name: SMSGroupName
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.smsgroupname
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Rename SMS group conversation.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ssgesturesios12fix
+Name: SSGestures iOS 12 Fix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ssgesturesios12fix
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Fix SSGestures crashing on iOS 12
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.staticzoom
+Name: StaticZoom
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.staticzoom
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Always show zoom slider in camera app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.stillcaptureenabler
+Name: Still Capture Enabler (iPadOS 15+)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.stillcaptureenabler
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Takes still images during video recording for iPadOS.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.tapformore
+Name: TapForMore
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.tapformore
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Manage packages via tap.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.tapvideoconfig
+Name: TapVideoConfig
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.tapvideoconfig
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Change video configuration directly in Camera app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.tossfaceefm
+Name: Toss Face Unicode 15.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.tossfaceefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Toss Face Emoji Unicode 15.0 (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.trollleds
+Name: TrollLEDs
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.trollleds
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: Controls flashlight LEDs with eases.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.twemojiefm
+Name: Twemoji 17.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.twemojiefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: Twemoji Emoji 17.0 (Unicode 17.0) (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.uncappedavplayer
+Name: UncappedAVPlayer
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.uncappedavplayer
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Bypasses the 2x playback speed cap in FigStreamPlayer (mediaserverd).
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.uyoucompat
+Name: uYouCompat
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.uyoucompat
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: uYou compatibility tweak for iOS < 13
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.videohfr
+Name: VideoHFR
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.videohfr
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Uses slo-mo HFR (720p/1080p 120 and 240, 4K120/100) as normal Camera Video.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.voiceoverflipswitch
+Name: VoiceOver Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.voiceoverflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for VoiceOver.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.watchinstallfix
+Name: WatchInstallFix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.watchinstallfix
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Fixes AppStore apps with extensionless Watch app not installable on incompatible devices.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.whatsallemojis
+Name: WhatsAllEmojis
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.whatsallemojis
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Ensure WhatsApp recognizes the latest emojis.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.whatsappefm
+Name: WhatsApp Emoji Unicode 17.0 (EFM)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.whatsappefm
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Themes
+Description: WhatsApp Emoji (Unicode 17.0) (EFM)
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youarethere
+Name: YouAreThere
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youarethere
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Disable "Video paused. Continue watching?" popup in YouTube app when you play a long video.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youchoosequality
+Name: YouChooseQuality
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youchoosequality
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Auto-select the video quality of choice in iOS YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.yougetcaption
+Name: YouGetCaption
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.yougetcaption
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Views and copies caption from YouTube videos.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youmusicpip
+Name: YouMusicPiP
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youmusicpip
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable native PiP in iOS YouTube Music app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youmute
+Name: YouMute
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youmute
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Mute/unmute videos in YouTube directly.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youpip
+Name: YouPiP
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youpip
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable native PiP in iOS YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youquality
+Name: YouQuality
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youquality
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: View/change video quality in iOS YouTube app faster.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youremembercaption
+Name: YouRememberCaption
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youremembercaption
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Makes YouTube remember your video caption setting.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youslider
+Name: YouSlider
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youslider
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Customize YouTube video slider and scrubber.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.youspeed
+Name: YouSpeed
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.youspeed
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: View/change video speed in iOS YouTube app faster.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytabconfig
+Name: YTABConfig
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytabconfig
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Configure A/B features in iOS YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytabconfigreset
+Name: YTABConfig Reset
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytabconfigreset
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Reset all A/B flags in YTABConfig on YouTube app launch.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytabgoodies
+Name: YTABGoodies
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytabgoodies
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enforce useful YouTube features that are otherwise 50/50 available to you.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytanotherminiplayer
+Name: YTAnotherMiniplayer
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytanotherminiplayer
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Uses an alternative YouTube miniplayer style.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytautofullscreen
+Name: YTAutoFullScreen
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytautofullscreen
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Automatically play videos in full screen.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytclassicvideoquality
+Name: YTClassicVideoQuality
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytclassicvideoquality
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Reverts to the original video quality selector in YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytdarker
+Name: YTDarker
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytdarker
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable native darker dark mode on YouTube.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytdarkeruyoupatch
+Name: YTDarker for uYou Patch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytdarkeruyoupatch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Make YTDarker work correctly with uYou tweak.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytlegacy
+Name: YouTube Legacy
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytlegacy
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Makes old YouTube versions work again.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytmabconfig
+Name: YTMABConfig
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytmabconfig
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Configure A/B features in iOS YouTube Music app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytnochecklocalnetwork
+Name: YTNoCheckLocalNetwork
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytnochecklocalnetwork
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Remove Local Network permission check in YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytnopaidpromo
+Name: YTNoPaidPromo
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytnopaidpromo
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Remove "Include paid promotion" banner from videos on YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytreexplore
+Name: YTReExplore
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytreexplore
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Removes Shorts tab and replaces with Explore tab in YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytshortsprogress
+Name: YTShortsProgress
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytshortsprogress
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable YouTube shorts progress/scrubber.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytsilentvote
+Name: YTSilentVote
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytsilentvote
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: No messages will pop up as you like/dislike videos.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytsystemappearance
+Name: YTSystemAppearance
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytsystemappearance
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable setting appearance based on system in YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytuhd
+Name: YTUHD
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytuhd
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Unlock 1440p and 2160p resolutions in iOS YouTube app.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytunshorts
+Name: YTUnShorts
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytunshorts
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Remove Shorts from YouTube app's feed.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytvideoerroralert
+Name: YTVideoErrorAlert
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytvideoerroralert
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Alert you with exact details when YouTube video error occurred.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytvideooverlay
+Name: YTVideoOverlay
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytvideooverlay
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: A helper tweak to add buttons on YouTube video overlay.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.ytx
+Name: YouTube X
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytx
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: A lightweight YouTube improvement tweak.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.ps.zoomtouchflipswitch
+Name: ZoomTouch Flipswitch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.zoomtouchflipswitch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Flipswitch toggle for ZoomTouch.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.spicat.flashorama
+Name: Flashorama
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spicat.flashorama
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: use Torch when Capturing Panorama!
+Author: SpicaT
+
+Package: com.dodikrepo.mirror.com.spicat.internalphotos
+Name: InternalPhotos
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spicat.internalphotos
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enable hidden Photos internal settings.
+Author: SpicaT
+
+Package: com.dodikrepo.mirror.com.spicat.photores
+Name: PhotoRes+
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spicat.photores
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Taking photos at any sizes.
+Author: Spica T
+
+Package: com.dodikrepo.mirror.com.spicat.phototorch
+Name: PhotoTorch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spicat.phototorch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: adjustable torch for camera app.
+Author: SpicaT
+
+Package: com.dodikrepo.mirror.com.spicat.transparentcamerabar
+Name: TransparentCameraBar
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spicat.transparentcamerabar
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Set opacity, hide and shrink camera bars.
+Author: SpicaT
+
+Package: com.dodikrepo.mirror.com.vxbakerxv.emojiskinprefs
+Name: EmojiSkinPrefs
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.vxbakerxv.emojiskinprefs
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Defaults emoji skin tone.
+Author: PoomSmart & vXBaKeRXv
+
+Package: com.dodikrepo.mirror.daniel.analytics
+Name: OSAnalytics
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: daniel.analytics
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Enables various enhancements within stock iOS crashlogs
+Author: daniel & PoomSmart
+
+Package: com.dodikrepo.mirror.org.thebigboss.dismissprogress
+Name: DismissProgress
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: org.thebigboss.dismissprogress
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Dismiss installation window without closing cydia.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.org.thebigboss.smoothcursor
+Name: SmoothCursor
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: org.thebigboss.smoothcursor
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Office 2013-styled cursor animation.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.org.thebigboss.swipeformore
+Name: SwipeForMore
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: org.thebigboss.swipeformore
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Manages packages in Cydia via swipe.
+Author: PoomSmart
+
+Package: com.dodikrepo.mirror.com.sugiuta.sumusicwidget
+Name: SUMusicWidget
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.sugiuta.sumusicwidget
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: An awesome Airaw Widgets extension!
+Author: sugiuta
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.adkeyboard
+Name: ADKeyboard
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.adkeyboard
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Make keyboard color adaptive to app color.
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.airaw.yahoomappatch
+Name: Airaw Yahoo Map Patch
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.airaw.yahoomappatch
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Airaw Split Native上でYahoo!カーナビをSplit表示した際、Mapbox地図の表示領域をCarPlayのウィンドウサイズに追従させるためのパッチです。
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.carglyph
+Name: CarGlyph
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.carglyph
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Apply IconBundles themes to CarPlay home and dock icons.
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.carmirror
+Name: CarMirror
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.carmirror
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: CarMirror — ReplayKit iPhone mirror for CarPlay with touch control.
+Author: dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.carscrub
+Name: CarScrub
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.carscrub
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Makes the CarPlay Now Playing progress bar scrubbable.
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.clockwidget
+Name: ClockWidget
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.clockwidget
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Airaw Widgets:Simple Digital clock widget,Requires Airaw ver 1.5!
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.culprit
+Name: Culprit
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.culprit
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: System & Utilities
+Description: Crash reports grouped by process. Colored presentation informed by slog (Ethan Arbuckle, https://github.com/EthanArbuckle/slog).
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.cylindercarplay
+Name: Cylinder CarPlay
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.cylindercarplay
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Cylinder icon page effects for CarPlay. Based on Cylinder Reborn (Ryan Nair) and original Cylinder (rweichler).
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.dashapp
+Name: DashApp (Rootless)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.dashapp
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: DashApp😎Change the lock screen camera to your favorite app.⚡️
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.homerorun
+Name: HomerRun
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.homerorun
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: A character runs on your status bar and speeds up with CPU load or network traffic 🏃
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.kbappdock
+Name: KBApp
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.kbappdock
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: You can arrange apps on the dock of keyboard ⌨️.
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.musiccontrol
+Name: MusicControl
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.musiccontrol
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Airaw Widgets:Simple music control,Requires Airaw ver 1.5!
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.twiwidget
+Name: TwiWidget
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.twiwidget
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: An awesome Airaw Widgets extension!Display your Twitter account information😎
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.jp.dcsyhi.zetsu
+Name: Zetsu
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.dcsyhi.zetsu
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Multitasking on iOS14.x
+Author: Dcsyhi
+
+Package: com.dodikrepo.mirror.ellekit
+Name: ElleKit (Beta)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: ellekit
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: ElleKit tweak injection libraries and loader
+Author: Evelyn
+
+Package: com.dodikrepo.mirror.oldabi
+Name: Legacy arm64e Support
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: oldabi
+Filename: ./meta.deb
+Size: 488
+SHA256: dcbe326c993e831fbd57e49c5d7159ca3354fe625e24ebd0f14bcc4ce9005138
+Section: Tweaks
+Description: Support for legacy arm64e ABI in iOS 15.0+
+Author: Evelyn
 

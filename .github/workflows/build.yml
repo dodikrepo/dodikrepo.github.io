@@ -31,14 +31,15 @@ jobs:
           done < tweaks.txt
 
           P="Packages.bz2"
+          BB="apt.thebigboss.org/repofiles/cydia/dists/stable/main/binary-iphoneos-arm/$P"
           for h in \
+            "$BB" \
             "opa334.github.io/$P" \
             "poomsmart.github.io/repo/$P" \
             "dcsyhi1998.github.io/$P" \
             "ellekit.space/$P" \
-            "p2kdev.github.io/repo/$P" \
-            "https://ichitaso.com"; do
-            curl -sL -A "Sileo/2.5" "https://$h" | bzcat 2>/dev/null | \
+            "p2kdev.github.io/repo/$P"; do
+            curl -sL -A "Sileo/2.5" "http://$h" | bzcat 2>/dev/null | \
             awk -v sz="$SIZE" -v sh="$SHA" '
               BEGIN { RS=""; FS="\n"; count=0 }
               count < 1200 && !/Package: gsc\./ && !/Package: cy\+/ {
@@ -71,8 +72,8 @@ jobs:
 
       - name: Commit
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "bot@https://github.com"
+          git config --global user.name "dodikrepo-bot"
+          git config --global user.email "dodikrepo-bot@localhost"
           git add meta.deb Packages Packages.bz2
-          git commit -m "Sort packages into clean categories" || exit 0
+          git commit -m "Sync 1200+ sorted tweaks" || exit 0
           git push

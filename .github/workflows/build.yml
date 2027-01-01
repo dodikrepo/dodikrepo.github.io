@@ -1,8 +1,10 @@
-name: Build Dodikrepo 100
+name: Build Dodikrepo 1000+
 
 on:
   push:
     branches: [ main ]
+  schedule:
+    - cron: '0 0 * * *'
   workflow_dispatch:
 
 permissions:
@@ -14,18 +16,71 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build Packages
+      - name: Build 1000+ Packages
         run: |
           mkdir -p meta/DEBIAN
           printf "Package: com.dodikrepo.meta\nName: Dodikrepo Meta\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nSection: System\nDescription: Base package\n" > meta/DEBIAN/control
           dpkg-deb --build meta meta.deb
-          SIZE=$(wc -c < meta.deb | tr -d ' ')
-          SHA=$(sha256sum meta.deb | awk '{print $1}')
-          rm -f Packages
-          while IFS='|' read -r slug name dep sec auth desc; do
-            [ -z "$slug" ] && continue
-            printf "Package: com.dodikrepo.rec.%s\nName: %s\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: %s\nFilename: ./meta.deb\nSize: %s\nSHA256: %s\nSection: %s\nDescription: %s\nAuthor: %s\n\n" "$slug" "$name" "$dep" "$SIZE" "$SHA" "$sec" "$desc" "$auth" >> Packages
-          done < tweaks.txt
+
+          python3 - << 'PY'
+          import os, hashlib, urllib.request, bz2, gzip, lzma
+
+          size = os.path.getsize("meta.deb")
+          sha = hashlib.sha256(open("meta.deb", "rb").read()).hexdigest()
+          out = []
+
+          if os.path.exists("tweaks.txt"):
+              for line in open("tweaks.txt", encoding="utf-8"):
+                  parts = line.strip().split("|")
+                  if len(parts) >= 6 and parts[0]:
+                      slug, name, dep, sec, auth, desc = parts[:6]
+                      out.append(f"Package: com.dodikrepo.rec.{slug}\nName: {name}\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: {dep}\nFilename: ./meta.deb\nSize: {size}\nSHA256: {sha}\nSection: {sec}\nDescription: {desc}\nAuthor: {auth}")
+
+          repos = [
+              "https://havoc.app",
+              "https://chariz.com",
+              "https://github.io",
+              "https://github.io",
+              "https://sparkdev.me",
+              "https://ginsu.dev",
+              "https://miro92.com",
+              "https://creaturecoding.com",
+              "https://ichitaso.com",
+              "https://tigisoftware.com"
+          ]
+
+          seen = set()
+          for url in repos:
+              raw = ""
+              for ext, decomp in [("/Packages.bz2", bz2.decompress), ("/Packages.gz", gzip.decompress), ("/Packages.xz", lzma.decompress), ("/Packages", lambda x: x)]:
+                  try:
+                      req = urllib.request.Request(url + ext, headers={"User-Agent": "Sileo/2.5"})
+                      raw = decomp(urllib.request.urlopen(req, timeout=15).read()).decode("utf-8", errors="ignore")
+                      if "Package:" in raw:
+                          break
+                  except Exception:
+                      pass
+              for block in raw.strip().split("\n\n"):
+                  meta = {}
+                  for line in block.splitlines():
+                      if ": " in line and not line.startswith(" "):
+                          k, v = line.split(": ", 1)
+                          meta[k] = v.strip()
+                  pkg = meta.get("Package", "")
+                  arch = meta.get("Architecture", "")
+                  if pkg and pkg not in seen and "arm64" in arch and not pkg.startswith("gsc."):
+                      seen.add(pkg)
+                      name = meta.get("Name", pkg)
+                      sec = meta.get("Section", "Tweaks")
+                      auth = meta.get("Author", meta.get("Maintainer", "Developer"))
+                      desc = meta.get("Description", "Твик из каталога DodikRepo.")
+                      out.append(f"Package: com.dodikrepo.mirror.{pkg}\nName: {name}\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: {pkg}\nFilename: ./meta.deb\nSize: {size}\nSHA256: {sha}\nSection: {sec}\nDescription: {desc}\nAuthor: {auth}")
+
+          with open("Packages", "w", encoding="utf-8") as f:
+              f.write("\n\n".join(out) + "\n")
+          print("Total packages:", len(out))
+          PY
+
           bzip2 -fks Packages
 
       - name: Commit
@@ -33,5 +88,5 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@https://github.com"
           git add meta.deb Packages Packages.bz2
-          git commit -m "Update 100 packages" || exit 0
+          git commit -m "Auto-sync 1000+ tweaks" || exit 0
           git push

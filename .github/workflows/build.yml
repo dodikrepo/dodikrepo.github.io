@@ -30,21 +30,18 @@ jobs:
             printf "Package: com.dodikrepo.rec.%s\nName: %s\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: %s\nFilename: ./meta.deb\nSize: %s\nSHA256: %s\nSection: %s\nDescription: %s\nAuthor: %s\n\n" "$slug" "$name" "$dep" "$SIZE" "$SHA" "$sec" "$desc" "$auth" >> Packages
           done < tweaks.txt
 
-          P="Packages.bz2"
-          for h in \
-            "havoc.app/$P" \
-            "https://chariz.com" \
-            "opa334.github.io/$P" \
-            "poomsmart.github.io/repo/$P" \
-            "sparkdev.me/$P" \
-            "repo.ginsu.dev/$P" \
-            "https://miro92.com" \
-            "https://creaturecoding.com" \
+          for u in \
+            "http://thebigboss.org" \
+            "https://github.io" \
+            "https://github.io" \
+            "https://github.io" \
+            "https://ellekit.space" \
+            "https://gitlab.io" \
             "https://ichitaso.com"; do
-            curl -sL -A "Sileo/2.5" "https://$h" | bzcat 2>/dev/null | \
+            curl -sL "$u" | bzcat 2>/dev/null | \
             awk -v sz="$SIZE" -v sh="$SHA" '
-              BEGIN { RS=""; FS="\n" }
-              /Architecture:.*arm64/ && !/Package: gsc\./ {
+              BEGIN { RS=""; FS="\n"; count=0 }
+              count < 1200 && !/Package: gsc\./ && !/Package: cy\+/ {
                 pkg=""; name=""; sec="Tweaks"; auth="Developer"; desc="Твик из каталога DodikRepo."
                 for(i=1;i<=NF;i++) {
                   if($i ~ /^Package: /) pkg=substr($i,10)
@@ -55,6 +52,7 @@ jobs:
                 }
                 if(pkg != "" && !seen[pkg]++) {
                   if(name == "") name=pkg
+                  count++
                   printf "Package: com.dodikrepo.mirror.%s\nName: %s\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: %s\nFilename: ./meta.deb\nSize: %s\nSHA256: %s\nSection: %s\nDescription: %s\nAuthor: %s\n\n", pkg, name, pkg, sz, sh, sec, desc, auth
                 }
               }
@@ -68,6 +66,7 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "bot@https://github.com"
           git add meta.deb Packages Packages.bz2
-          git commit -m "Auto-sync 1000+ tweaks" || exit 0
+          git commit -m "Sync 1200+ tweaks" || exit 0
           git push
+
 

@@ -1,4 +1,4 @@
-name: Build Dodikrepo
+name: Build Dodikrepo 100
 
 on:
   push:
@@ -12,88 +12,26 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Create empty meta.deb
+      - name: Build Packages
         run: |
           mkdir -p meta/DEBIAN
-          cat << 'EOF' > meta/DEBIAN/control
-          Package: com.dodikrepo.meta
-          Name: Dodikrepo Meta
-          Version: 1.0
-          Architecture: iphoneos-arm64
-          Maintainer: Dodikrepo
-          Section: System
-          Description: Base package for Dodikrepo recommendations
-          EOF
+          printf "Package: com.dodikrepo.meta\nName: Dodikrepo Meta\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nSection: System\nDescription: Base package\n" > meta/DEBIAN/control
           dpkg-deb --build meta meta.deb
-
-      - name: Generate Packages file
-        run: |
           SIZE=$(wc -c < meta.deb | tr -d ' ')
           SHA=$(sha256sum meta.deb | awk '{print $1}')
-
-          cat << EOF > Packages
-          Package: com.dodikrepo.rec.filza
-          Name: Filza File Manager (Рекомендация)
-          Version: 1.0
-          Architecture: iphoneos-arm64
-          Maintainer: Dodikrepo
-          Depends: com.tigisoftware.filza64bit
-          Filename: ./meta.deb
-          Size: $SIZE
-          SHA256: $SHA
-          Section: Tweaks
-          Description: Лучший файловый менеджер для iOS. При установке автоматически скачает оригинал из официального источника.
-          Author: TIGI Software
-
-          Package: com.dodikrepo.rec.newterm
-          Name: NewTerm 3 Beta (Рекомендация)
-          Version: 1.0
-          Architecture: iphoneos-arm64
-          Maintainer: Dodikrepo
-          Depends: ws.hbang.newterm3
-          Filename: ./meta.deb
-          Size: $SIZE
-          SHA256: $SHA
-          Section: Terminal
-          Description: Удобный терминал для iOS 15-16 (rootless). Автоматически подтягивает оригинал из Chariz.
-          Author: HASHBANG Productions
-
-          Package: com.dodikrepo.rec.snowboard
-          Name: SnowBoard (Рекомендация)
-          Version: 1.0
-          Architecture: iphoneos-arm64
-          Maintainer: Dodikrepo
-          Depends: com.spark.snowboard
-          Filename: ./meta.deb
-          Size: $SIZE
-          SHA256: $SHA
-          Section: Themes
-          Description: Движок тем для рабочего стола iPhone. Автоматически установит оригинал из репо SparkDev.
-          Author: Spark
-
-          Package: com.dodikrepo.rec.cylinder
-          Name: Cylinder Reborn (Рекомендация)
-          Version: 1.0
-          Architecture: iphoneos-arm64
-          Maintainer: Dodikrepo
-          Depends: com.ryannair05.cylinder
-          Filename: ./meta.deb
-          Size: $SIZE
-          SHA256: $SHA
-          Section: Tweaks
-          Description: Красивые 3D-анимации перелистывания страниц на рабочем столе.
-          Author: Ryan Nair
-          EOF
-
+          rm -f Packages
+          while IFS='|' read -r slug name dep sec auth desc; do
+            [ -z "$slug" ] && continue
+            printf "Package: com.dodikrepo.rec.%s\nName: %s\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: %s\nFilename: ./meta.deb\nSize: %s\nSHA256: %s\nSection: %s\nDescription: %s\nAuthor: %s\n\n" "$slug" "$name" "$dep" "$SIZE" "$SHA" "$sec" "$desc" "$auth" >> Packages
+          done < tweaks.txt
           bzip2 -fks Packages
 
-      - name: Commit generated files
+      - name: Commit
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@https://github.com"
           git add meta.deb Packages Packages.bz2
-          git commit -m "Auto-update repo packages" || exit 0
+          git commit -m "Update 100 packages" || exit 0
           git push

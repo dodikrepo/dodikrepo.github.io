@@ -1,1 +1,51 @@
+Package: com.dodikrepo.rec.filza
+Name: Filza File Manager (Рекомендация)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.tigisoftware.filza64bit
+Filename: ./meta.deb
+Size: 504
+SHA256: 32f8fcf6d0d7ba85233cc90877d4adeeb17254721ef478b449e683f061779957
+Section: Tweaks
+Description: Лучший файловый менеджер для iOS. При установке автоматически скачает оригинал из официального источника.
+Author: TIGI Software
 
+Package: com.dodikrepo.rec.newterm
+Name: NewTerm 3 Beta (Рекомендация)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: ws.hbang.newterm3
+Filename: ./meta.deb
+Size: 504
+SHA256: 32f8fcf6d0d7ba85233cc90877d4adeeb17254721ef478b449e683f061779957
+Section: Terminal
+Description: Удобный терминал для iOS 15-16 (rootless). Автоматически подтягивает оригинал из Chariz.
+Author: HASHBANG Productions
+
+Package: com.dodikrepo.rec.snowboard
+Name: SnowBoard (Рекомендация)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spark.snowboard
+Filename: ./meta.deb
+Size: 504
+SHA256: 32f8fcf6d0d7ba85233cc90877d4adeeb17254721ef478b449e683f061779957
+Section: Themes
+Description: Движок тем для рабочего стола iPhone. Автоматически установит оригинал из репо SparkDev.
+Author: Spark
+
+Package: com.dodikrepo.rec.cylinder
+Name: Cylinder Reborn (Рекомендация)
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ryannair05.cylinder
+Filename: ./meta.deb
+Size: 504
+SHA256: 32f8fcf6d0d7ba85233cc90877d4adeeb17254721ef478b449e683f061779957
+Section: Tweaks
+Description: Красивые 3D-анимации перелистывания страниц на рабочем столе.
+Author: Ryan Nair

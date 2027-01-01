@@ -30,15 +30,18 @@ jobs:
             printf "Package: com.dodikrepo.rec.%s\nName: %s\nVersion: 1.0\nArchitecture: iphoneos-arm64\nMaintainer: Dodikrepo\nDepends: %s\nFilename: ./meta.deb\nSize: %s\nSHA256: %s\nSection: %s\nDescription: %s\nAuthor: %s\n\n" "$slug" "$name" "$dep" "$SIZE" "$SHA" "$sec" "$desc" "$auth" >> Packages
           done < tweaks.txt
 
-          for url in \
-            "https://havoc.app" \
+          P="Packages.bz2"
+          for h in \
+            "havoc.app/$P" \
             "https://chariz.com" \
-            "https://github.io" \
-            "https://github.io" \
-            "https://sparkdev.me" \
-            "https://ginsu.dev" \
-            "https://miro92.com"; do
-            curl -sL -A "Sileo/2.5" "$url" | bzcat 2>/dev/null | \
+            "opa334.github.io/$P" \
+            "poomsmart.github.io/repo/$P" \
+            "sparkdev.me/$P" \
+            "repo.ginsu.dev/$P" \
+            "https://miro92.com" \
+            "https://creaturecoding.com" \
+            "https://ichitaso.com"; do
+            curl -sL -A "Sileo/2.5" "https://$h" | bzcat 2>/dev/null | \
             awk -v sz="$SIZE" -v sh="$SHA" '
               BEGIN { RS=""; FS="\n" }
               /Architecture:.*arm64/ && !/Package: gsc\./ {
@@ -63,7 +66,7 @@ jobs:
       - name: Commit
         run: |
           git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@https://github.com"
+          git config --global user.email "bot@https://github.com"
           git add meta.deb Packages Packages.bz2
           git commit -m "Auto-sync 1000+ tweaks" || exit 0
           git push

@@ -1,51 +1,1300 @@
 Package: com.dodikrepo.rec.filza
-Name: Filza File Manager (Рекомендация)
+Name: Filza File Manager
 Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.tigisoftware.filza64bit
 Filename: ./meta.deb
-Size: 502
-SHA256: 2626e10f1799013f1eb5017c83074a9f70c231da1711cfbf008acdad5ae6c46b
-Section: Tweaks
-Description: Лучший файловый менеджер для iOS. При установке автоматически скачает оригинал из официального источника.
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Файловый менеджер с полным root-доступом.
 Author: TIGI Software
 
 Package: com.dodikrepo.rec.newterm
-Name: NewTerm 3 Beta (Рекомендация)
+Name: NewTerm 3 Beta
 Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: ws.hbang.newterm3
 Filename: ./meta.deb
-Size: 502
-SHA256: 2626e10f1799013f1eb5017c83074a9f70c231da1711cfbf008acdad5ae6c46b
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
 Section: Terminal
-Description: Удобный терминал для iOS 15-16 (rootless). Автоматически подтягивает оригинал из Chariz.
-Author: HASHBANG Productions
+Description: Мобильный терминал для iOS 15-16.
+Author: HASHBANG
+
+Package: com.dodikrepo.rec.icleaner
+Name: iCleaner Pro
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.exile90.icleanerpro
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Глубокая очистка кэша и управление демонами.
+Author: Ivano Bilenchi
+
+Package: com.dodikrepo.rec.choicy
+Name: Choicy
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.choicy
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Отключение инъекции твиков для выбранных приложений.
+Author: opa334
+
+Package: com.dodikrepo.rec.crane
+Name: Crane
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.crane
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Несколько аккаунтов и контейнеров для любого приложения.
+Author: opa334
 
 Package: com.dodikrepo.rec.snowboard
-Name: SnowBoard (Рекомендация)
+Name: SnowBoard
 Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.spark.snowboard
 Filename: ./meta.deb
-Size: 502
-SHA256: 2626e10f1799013f1eb5017c83074a9f70c231da1711cfbf008acdad5ae6c46b
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
 Section: Themes
-Description: Движок тем для рабочего стола iPhone. Автоматически установит оригинал из репо SparkDev.
+Description: Главный движок тем для замены иконок.
 Author: Spark
 
 Package: com.dodikrepo.rec.cylinder
-Name: Cylinder Reborn (Рекомендация)
+Name: Cylinder Reborn
 Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: Dodikrepo
 Depends: com.ryannair05.cylinder
 Filename: ./meta.deb
-Size: 502
-SHA256: 2626e10f1799013f1eb5017c83074a9f70c231da1711cfbf008acdad5ae6c46b
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
 Section: Tweaks
-Description: Красивые 3D-анимации перелистывания страниц на рабочем столе.
+Description: 3D-анимации при перелистывании страниц.
 Author: Ryan Nair
+
+Package: com.dodikrepo.rec.atria
+Name: Atria
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: me.lau.atria
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Настройка сетки иконок и отступов на экране.
+Author: ren7995
+
+Package: com.dodikrepo.rec.ampere
+Name: Ampere
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.mtac.ampere
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Проценты заряда внутри значка батареи.
+Author: MTAC
+
+Package: com.dodikrepo.rec.gesturesxv
+Name: GesturesXV
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.fiore.gesturesxv
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Жесты навигации от современных iPhone без кнопки Home.
+Author: fiore
+
+Package: com.dodikrepo.rec.ccmodules
+Name: CCModules
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.jailbreak365.safeccmodules
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Control Center
+Description: Дополнительные модули для Пункта управления.
+Author: jailbreak365
+
+Package: com.dodikrepo.rec.lynx2
+Name: Lynx 2
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.mtac.lynx2
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Комбайн с сотнями настроек всей системы iOS.
+Author: MTAC
+
+Package: com.dodikrepo.rec.laetus
+Name: Laetus
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spark.laetus
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Кастомные темы и подсветка для клавиатуры.
+Author: Spark
+
+Package: com.dodikrepo.rec.copylog
+Name: CopyLog
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: me.tomt000.copylog
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Умная история буфера обмена с быстрым вызовом.
+Author: TomT000
+
+Package: com.dodikrepo.rec.trollstorehelper
+Name: TrollStore Helper
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.trollstorehelper
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Утилита для установки и обновления TrollStore.
+Author: opa334
+
+Package: com.dodikrepo.rec.amber
+Name: Amber
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.amber
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Управление тёплым и холодным светом вспышки.
+Author: PoomSmart
+
+Package: com.dodikrepo.rec.shuffle
+Name: shuffle
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.creaturecoding.shuffle
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Группировка твиков и репозиториев в Настройках.
+Author: CreatureSurvive
+
+Package: com.dodikrepo.rec.preferenceorganizer2
+Name: PreferenceOrganizer 2
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: net.angelxwind.preferenceorganizer2
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Упорядочивание разделов в Настройках.
+Author: Karen
+
+Package: com.dodikrepo.rec.powerselector
+Name: PowerSelector
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ichitaso.powerselector11
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Быстрый респринг и переход в Safe Mode.
+Author: ichitaso
+
+Package: com.dodikrepo.rec.tweakcompatible
+Name: tweakCompatible
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: bz.jed.tweakcompatible
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Проверка совместимости твиков с вашей iOS.
+Author: jed
+
+Package: com.dodikrepo.rec.appsync
+Name: AppSync Unified
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: net.angelxwind.appsyncunified
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Установка неподписанных IPA-приложений.
+Author: Karen
+
+Package: com.dodikrepo.rec.rocketbootstrap
+Name: RocketBootstrap
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.rpetrich.rocketbootstrap
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Системная библиотека для взаимодействия твиков.
+Author: Ryan Petrich
+
+Package: com.dodikrepo.rec.ellekit
+Name: ElleKit
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: ellekit
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Современный инжектор твиков для rootless.
+Author: Evelyn
+
+Package: com.dodikrepo.rec.libgcuniversal
+Name: libGcUniversal
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.mrgcgamer.libgcuniversal
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Библиотека настроек и палитры цветов.
+Author: MrGcGamer
+
+Package: com.dodikrepo.rec.alderis
+Name: Alderis Color Picker
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: ws.hbang.alderis
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Удобный выбор цветов в настройках твиков.
+Author: HASHBANG
+
+Package: com.dodikrepo.rec.exiwall
+Name: Exiwall
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.foxfort.exiwall
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Эффект глубины обоев поверх часов на локскрине.
+Author: FoxfortMobile
+
+Package: com.dodikrepo.rec.aim
+Name: AIM Pro
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ali.aimpro
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Кастомизация часов на экране блокировки в стиле iOS 16.
+Author: Ali
+
+Package: com.dodikrepo.rec.kalm
+Name: Kalm
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: hi.my.name.is.ubik.kalm
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Минималистичные часы и погода на локскрине.
+Author: ubik
+
+Package: com.dodikrepo.rec.jellyfish
+Name: Jellyfish
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: xyz.royalapps.jellyfish
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Стильные цветные часы и погода для локскрина.
+Author: Justin Proulx
+
+Package: com.dodikrepo.rec.axon
+Name: Axon
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: me.nepeta.axon
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Компактная группировка уведомлений по иконкам.
+Author: Nepeta
+
+Package: com.dodikrepo.rec.velvet2
+Name: Velvet 2
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.initwithframe.velvet2
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Настройка цвета, границ и стиля уведомлений.
+Author: initWithFrame
+
+Package: com.dodikrepo.rec.lockpluspro
+Name: LockPlus Pro
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.junesiphone.lockpluspro
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Тысячи виджетов и тем для экрана блокировки.
+Author: June
+
+Package: com.dodikrepo.rec.xenhtml
+Name: Xen HTML
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.matchstic.xenhtml
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Widgets
+Description: Установка HTML-виджетов на рабочий стол.
+Author: Matchstic
+
+Package: com.dodikrepo.rec.hswidgets
+Name: HSWidgets
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.dgh0st.hswidgets
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Widgets
+Description: Добавление кастомных виджетов между иконками.
+Author: DGh0st
+
+Package: com.dodikrepo.rec.boxy4
+Name: Boxy 4
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.irepo.boxy4
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Homescreen
+Description: Быстрая настройка расположения иконок жестами.
+Author: William Vabrinskas
+
+Package: com.dodikrepo.rec.springtomize5
+Name: Springtomize 5
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.sharedroutine.springtomize5
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Полная настройка анимаций, папок и дока.
+Author: sharedRoutine
+
+Package: com.dodikrepo.rec.floatingdockplus
+Name: FloatingDockPlus 15
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.p2kdev.floatingdockplus15
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Homescreen
+Description: Плавающий док как на iPad с режимом Split View.
+Author: P2KDev
+
+Package: com.dodikrepo.rec.primalfolder2
+Name: PrimalFolder 2
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ichitaso.primalfolder2
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Homescreen
+Description: Открытие папок по свайпу и отображение первой иконки.
+Author: ichitaso
+
+Package: com.dodikrepo.rec.boldersreborn
+Name: Bolders Reborn
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.nightwind.boldersreborn
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Homescreen
+Description: Полноэкранные и удобные папки на рабочем столе.
+Author: Nightwind
+
+Package: com.dodikrepo.rec.badgebar
+Name: BadgeBar
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.jannikcrack.badgebar
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Homescreen
+Description: Замена кружков уведомлений на аккуратные полоски.
+Author: JannikCrack
+
+Package: com.dodikrepo.rec.colorbadges
+Name: ColorBadges
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.golddavid.colorbadges-new
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Homescreen
+Description: Окрашивание значков уведомлений в цвет иконки.
+Author: David Goldman
+
+Package: com.dodikrepo.rec.dopeconvos
+Name: DopeConvos
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.twickd.ethan-whited.dopeconvos
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Messages
+Description: Полная кастомизация цветов и фонов в iMessage.
+Author: Ethan Whited
+
+Package: com.dodikrepo.rec.barmoji
+Name: Barmoji
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.cpdigitaldarkroom.barmoji
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Keyboard
+Description: Панель быстрого доступа к эмодзи под клавиатурой.
+Author: CPDigitalDarkroom
+
+Package: com.dodikrepo.rec.dockx
+Name: DockX
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.udevs.dockx
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Keyboard
+Description: Кнопки копирования, вставки и отмены на клавиатуре.
+Author: udevs
+
+Package: com.dodikrepo.rec.swipeselection
+Name: SwipeSelection
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.iky1e.swipeselection
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Keyboard
+Description: Перемещение курсора свайпом по клавиатуре.
+Author: Kyle Howells
+
+Package: com.dodikrepo.rec.shortmoji2
+Name: Shortmoji 2
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.miro.shortmoji2
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Keyboard
+Description: Панель инструментов и эмодзи для клавиатуры.
+Author: MiRO92
+
+Package: com.dodikrepo.rec.snapper2
+Name: Snapper 2
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.jontelang.snapper2.packix
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Скриншот выделенной области экрана поверх окон.
+Author: Jonathan Winger Lang
+
+Package: com.dodikrepo.rec.snapper3
+Name: Snapper 3
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.jontelang.snapper3
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Умные скриншоты и распознавание текста с экрана.
+Author: Jonathan Winger Lang
+
+Package: com.dodikrepo.rec.activator
+Name: Activator
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: libactivator
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Назначение действий на кнопки, жесты и события.
+Author: Ryan Petrich
+
+Package: com.dodikrepo.rec.tetherme
+Name: TetherMe
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: net.tetherme.tetherme8
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Снятие ограничений на раздачу интернета.
+Author: Sam Bingner
+
+Package: com.dodikrepo.rec.cr4shed
+Name: Cr4shed
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.muirey03.cr4shed
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Подробные логи причин вылета приложений.
+Author: Muirey03
+
+Package: com.dodikrepo.rec.appstoreplusplus
+Name: AppStore++
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.cokepokes.appstoreplusplus
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Откат приложений в App Store на старые версии.
+Author: CokePokes
+
+Package: com.dodikrepo.rec.appsmanager
+Name: Apps Manager
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.tigisoftware.appdatamanager
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Резервное копирование и сброс данных приложений.
+Author: TIGI Software
+
+Package: com.dodikrepo.rec.safariplus
+Name: Safari Plus
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.opa334.safariplus
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Менеджер загрузок и настройки браузера Safari.
+Author: opa334
+
+Package: com.dodikrepo.rec.uyou
+Name: uYou
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.miro.uyou
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Блокировка рекламы, фон и скачивание видео в YouTube.
+Author: MiRO92
+
+Package: com.dodikrepo.rec.sponsorblock
+Name: iSponsorBlock
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.galacticdev.isponsorblock
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Автопропуск рекламных интеграций в YouTube.
+Author: Galactic Dev
+
+Package: com.dodikrepo.rec.ytuhd
+Name: YTUHD
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.ytuhd
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Разблокировка качества 1440p и 4K в YouTube.
+Author: PoomSmart
+
+Package: com.dodikrepo.rec.returnyoutubedislike
+Name: Return YouTube Dislike
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ps.returnyoutubedislike
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Возвращает счётчик дизлайков в YouTube.
+Author: PoomSmart
+
+Package: com.dodikrepo.rec.spotilife
+Name: Spotilife
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.julioverne.spotilife
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Отключение рекламы и снятие ограничений в Spotify.
+Author: julioverne
+
+Package: com.dodikrepo.rec.dlinstagram
+Name: Rocket for Instagram
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: me.alfhaily.rocket
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Social
+Description: Скачивание фото/видео и просмотр историй в Instagram.
+Author: Majd Alfhaily
+
+Package: com.dodikrepo.rec.watusi3
+Name: Watusi 3
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.fouadraheb.watusi3
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Social
+Description: Расширенная приватность и функции для WhatsApp.
+Author: Fouad Raheb
+
+Package: com.dodikrepo.rec.dleasy
+Name: DLEasy
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: me.ahmedbafkir.dleasy
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Сохранение видео и фото из соцсетей в один тап.
+Author: AhmedBafkir
+
+Package: com.dodikrepo.rec.mitsuhforever
+Name: Mitsuha Forever
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ryannair05.mitsuhaforever
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Живой аудио-эквалайзер на локскрине и в плеере.
+Author: Ryan Nair
+
+Package: com.dodikrepo.rec.colorflow5
+Name: ColorFlow 5
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.golddavid.colorflow5
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Окрашивание плеера в цвета обложки трека.
+Author: David Goldman
+
+Package: com.dodikrepo.rec.eqe
+Name: EQE
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.r333d.eqe
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Системный параметрический эквалайзер для наушников.
+Author: Reed Weichler
+
+Package: com.dodikrepo.rec.volumepercent
+Name: VolumePercent
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.gilshahar7.volumepercent
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Отображение точных процентов громкости на ползунке.
+Author: gilshahar7
+
+Package: com.dodikrepo.rec.huddy
+Name: Huddy
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.mtac.huddy
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Компактный индикатор громкости и звонка.
+Author: MTAC
+
+Package: com.dodikrepo.rec.pencilschargingindicator
+Name: PencilChargingIndicator
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.shiftcmdk.pencilchargingindicator
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Уведомления о зарядке в стиле Apple Pencil.
+Author: shiftcmdk
+
+Package: com.dodikrepo.rec.lowbatterybanner
+Name: LowBatteryBanner
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spark.lowbatterybanner
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Заменяет окно 20% заряда на аккуратный баннер.
+Author: Spark
+
+Package: com.dodikrepo.rec.autounlockx
+Name: AutoUnlockX
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spark.autounlockx
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Мгновенная разблокировка без свайпа вверх.
+Author: Spark
+
+Package: com.dodikrepo.rec.passby
+Name: PassBy
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.giorgioiavicoli.passby
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Security
+Description: Автоввод пароля при подключении к домашнему Wi-Fi.
+Author: Giorgio Iavicoli
+
+Package: com.dodikrepo.rec.bioprotectxs
+Name: BioProtect XS
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: net.limneos.bioprotectxs
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Security
+Description: Защита приложений и папок по Touch ID / Face ID.
+Author: Elias Limneos
+
+Package: com.dodikrepo.rec.checkl0ck
+Name: Checkl0ck
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.foxfort.checkl0ck
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Security
+Description: Работа Touch ID и пароля с checkra1n/palera1n.
+Author: FoxfortMobile
+
+Package: com.dodikrepo.rec.diskprobe
+Name: DiskProbe
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.creaturecoding.diskprobe
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Анализ занятого места на диске iPhone.
+Author: CreatureSurvive
+
+Package: com.dodikrepo.rec.cocoatop
+Name: CocoaTop
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: ru.domo.cocoatop64
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Диспетчер задач и процессов iOS.
+Author: Domo
+
+Package: com.dodikrepo.rec.systeminfo
+Name: System Info
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: xyz.xninja.systeminfo
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Расширенная информация о батарее и железе.
+Author: ARX8x
+
+Package: com.dodikrepo.rec.batterylife
+Name: BatteryLife
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.rbt.batterylife
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Точная ёмкость и циклы зарядки аккумулятора.
+Author: rbt
+
+Package: com.dodikrepo.rec.powercuff
+Name: Powercuff
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.rpetrich.powercuff
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Продвинутое энергосбережение процессора.
+Author: Ryan Petrich
+
+Package: com.dodikrepo.rec.cappd
+Name: Cappd
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.dpkg.cappd
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: System
+Description: Отключение лишних фоновых демонов для экономии заряда.
+Author: dpkg_
+
+Package: com.dodikrepo.rec.noslowanimations
+Name: NoSlowAnimations
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.marcosinghof.noslowanimations
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Ускорение всех системных анимаций iOS в 2 раза.
+Author: Marco Singhof
+
+Package: com.dodikrepo.rec.relocatereborn
+Name: Relocate Reborn
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: me.nepeta.relocate
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Подмена GPS-геолокации для любого приложения.
+Author: Nepeta
+
+Package: com.dodikrepo.rec.locsim
+Name: LocSim
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.udevsharold.locsim
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Лёгкая симуляция координат на карте.
+Author: udevs
+
+Package: com.dodikrepo.rec.audiorecorderxs
+Name: AudioRecorder XS
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: net.limneos.audiorecorderxs
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Запись телефонных звонков и голосовых.
+Author: Elias Limneos
+
+Package: com.dodikrepo.rec.callbarxs
+Name: CallBar XS
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: net.limneos.callbarxs
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Компактная панель входящего вызова.
+Author: Elias Limneos
+
+Package: com.dodikrepo.rec.nicebarx
+Name: NiceBarX
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.niceios.nicebarx15
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Status Bar
+Description: Полная кастомизация статус-бара, часов и батареи.
+Author: NiceiOS
+
+Package: com.dodikrepo.rec.waqt
+Name: Waqt
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.p2kdev.waqt
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Status Bar
+Description: Отображение даты и секунд под часами.
+Author: P2KDev
+
+Package: com.dodikrepo.rec.moorebarx13
+Name: MooreBarX13
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: net.tateu.moorebarx13
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Status Bar
+Description: Иконки уведомлений прямо в статус-баре.
+Author: tateu
+
+Package: com.dodikrepo.rec.hidebarx
+Name: HideBarX
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spark.hidebarx
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Скрытие нижней полоски Home Bar.
+Author: Spark
+
+Package: com.dodikrepo.rec.saw
+Name: Saw
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.fpt.saw
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Убирает лишние пустые отступы внизу экрана.
+Author: Frozen Penguin
+
+Package: com.dodikrepo.rec.cleanhomescreen
+Name: CleanHomeScreen
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: xyz.royalapps.cleanhomescreen
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Homescreen
+Description: Скрытие подписей иконок и точек страниц.
+Author: Justin Proulx
+
+Package: com.dodikrepo.rec.dots2
+Name: Dots 2
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ladshyam.dots2
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Светящиеся точки уведомлений на выключенном экране.
+Author: ShyamLad
+
+Package: com.dodikrepo.rec.hyperion
+Name: Hyperion
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.spark.hyperion
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Always-On Display и световые индикаторы.
+Author: Spark
+
+Package: com.dodikrepo.rec.lastlook
+Name: LastLook
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.anthopak.lastlook
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Плавный режим Always-On Display при блокировке.
+Author: Anthopak
+
+Package: com.dodikrepo.rec.gradi
+Name: Gradi
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ginsu.gradi
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Media
+Description: Красивый градиентный плеер на экране блокировки.
+Author: Ginsu
+
+Package: com.dodikrepo.rec.kumquat
+Name: Kumquat
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ginsu.kumquat
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Настройка положения виджета плеера на локскрине.
+Author: Ginsu
+
+Package: com.dodikrepo.rec.kayoko
+Name: Kayoko
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.kayoko.kayoko
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Utilities
+Description: Бесплатный менеджер истории буфера обмена.
+Author: ginsudev
+
+Package: com.dodikrepo.rec.dodo
+Name: Dodo
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ginsu.dodo
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Lockscreen
+Description: Минималистичный экран блокировки с погодой.
+Author: Ginsu
+
+Package: com.dodikrepo.rec.ena
+Name: Ena
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.ginsu.ena
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Удобное переключение режимов звука.
+Author: Ginsu
+
+Package: com.dodikrepo.rec.zetsu
+Name: Zetsu
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: com.dcsyhi.zetsu
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Запуск приложений в плавающих окнах поверх экрана.
+Author: dcsyhi
+
+Package: com.dodikrepo.rec.milkyway4
+Name: MilkyWay 4
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Dodikrepo
+Depends: jp.akusio.milkyway4
+Filename: ./meta.deb
+Size: 486
+SHA256: 11a484de323ae3a488f0aaf2b466dcd8de4840f5c05a14f2b99efb10abd31ae0
+Section: Tweaks
+Description: Оконная многозадачность как на компьютере.
+Author: akusio
+

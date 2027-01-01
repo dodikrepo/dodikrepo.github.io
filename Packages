@@ -6,7 +6,7 @@ Maintainer: Dodikrepo
 Depends: ellekit
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: ! Внимание! Репо сделан вайбкодингом
 Description: Внимание! Этот репо был сделан почти полностью вайбкодингом, автор проблемы со стабильностью на себя не берёт, качайте всё на свой страх и риск. Список нужных репозиториев и помощь в нашем ТГК: t.me/DodikRepo
 Author: Dodikrepo
@@ -19,7 +19,7 @@ Maintainer: Dodikrepo
 Depends: com.tigisoftware.filza64bit
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Файловый менеджер с полным root-доступом.
 Author: TIGI Software
@@ -32,7 +32,7 @@ Maintainer: Dodikrepo
 Depends: ws.hbang.newterm3
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Terminal
 Description: Мобильный терминал для iOS 15-16.
 Author: HASHBANG
@@ -45,7 +45,7 @@ Maintainer: Dodikrepo
 Depends: com.exile90.icleanerpro
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Глубокая очистка кэша и управление демонами.
 Author: Ivano Bilenchi
@@ -58,7 +58,7 @@ Maintainer: Dodikrepo
 Depends: com.opa334.choicy
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Отключение инъекции твиков для выбранных приложений.
 Author: opa334
@@ -71,7 +71,7 @@ Maintainer: Dodikrepo
 Depends: com.opa334.crane
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Несколько аккаунтов и контейнеров для любого приложения.
 Author: opa334
@@ -84,7 +84,7 @@ Maintainer: Dodikrepo
 Depends: com.spark.snowboard
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Themes
 Description: Главный движок тем для замены иконок.
 Author: Spark
@@ -97,7 +97,7 @@ Maintainer: Dodikrepo
 Depends: com.ryannair05.cylinder
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: 3D-анимации при перелистывании страниц.
 Author: Ryan Nair
@@ -110,7 +110,7 @@ Maintainer: Dodikrepo
 Depends: me.lau.atria
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Настройка сетки иконок и отступов на экране.
 Author: ren7995
@@ -123,7 +123,7 @@ Maintainer: Dodikrepo
 Depends: com.mtac.ampere
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Проценты заряда внутри значка батареи.
 Author: MTAC
@@ -136,7 +136,7 @@ Maintainer: Dodikrepo
 Depends: com.fiore.gesturesxv
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Жесты навигации от современных iPhone без кнопки Home.
 Author: fiore
@@ -149,7 +149,7 @@ Maintainer: Dodikrepo
 Depends: com.jailbreak365.safeccmodules
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Control Center
 Description: Дополнительные модули для Пункта управления.
 Author: jailbreak365
@@ -162,7 +162,7 @@ Maintainer: Dodikrepo
 Depends: com.mtac.lynx2
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Комбайн с сотнями настроек всей системы iOS.
 Author: MTAC
@@ -175,7 +175,7 @@ Maintainer: Dodikrepo
 Depends: com.spark.laetus
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Кастомные темы и подсветка для клавиатуры.
 Author: Spark
@@ -188,7 +188,7 @@ Maintainer: Dodikrepo
 Depends: me.tomt000.copylog
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Умная история буфера обмена с быстрым вызовом.
 Author: TomT000
@@ -201,7 +201,7 @@ Maintainer: Dodikrepo
 Depends: com.opa334.trollstorehelper
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Утилита для установки и обновления TrollStore.
 Author: opa334
@@ -214,7 +214,7 @@ Maintainer: Dodikrepo
 Depends: com.ps.amber
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Управление тёплым и холодным светом вспышки.
 Author: PoomSmart
@@ -227,7 +227,7 @@ Maintainer: Dodikrepo
 Depends: com.creaturecoding.shuffle
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Группировка твиков и репозиториев в Настройках.
 Author: CreatureSurvive
@@ -240,7 +240,7 @@ Maintainer: Dodikrepo
 Depends: net.angelxwind.preferenceorganizer2
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Упорядочивание разделов в Настройках.
 Author: Karen
@@ -253,7 +253,7 @@ Maintainer: Dodikrepo
 Depends: com.ichitaso.powerselector11
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Быстрый респринг и переход в Safe Mode.
 Author: ichitaso
@@ -266,7 +266,7 @@ Maintainer: Dodikrepo
 Depends: bz.jed.tweakcompatible
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Проверка совместимости твиков с вашей iOS.
 Author: jed
@@ -279,7 +279,7 @@ Maintainer: Dodikrepo
 Depends: net.angelxwind.appsyncunified
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Установка неподписанных IPA-приложений.
 Author: Karen
@@ -292,7 +292,7 @@ Maintainer: Dodikrepo
 Depends: com.rpetrich.rocketbootstrap
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Системная библиотека для взаимодействия твиков.
 Author: Ryan Petrich
@@ -305,7 +305,7 @@ Maintainer: Dodikrepo
 Depends: ellekit
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Современный инжектор твиков для rootless.
 Author: Evelyn
@@ -318,7 +318,7 @@ Maintainer: Dodikrepo
 Depends: com.mrgcgamer.libgcuniversal
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Библиотека настроек и палитры цветов.
 Author: MrGcGamer
@@ -331,7 +331,7 @@ Maintainer: Dodikrepo
 Depends: ws.hbang.alderis
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Удобный выбор цветов в настройках твиков.
 Author: HASHBANG
@@ -344,7 +344,7 @@ Maintainer: Dodikrepo
 Depends: com.foxfort.exiwall
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Эффект глубины обоев поверх часов на локскрине.
 Author: FoxfortMobile
@@ -357,7 +357,7 @@ Maintainer: Dodikrepo
 Depends: com.ali.aimpro
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Кастомизация часов на экране блокировки в стиле iOS 16.
 Author: Ali
@@ -370,7 +370,7 @@ Maintainer: Dodikrepo
 Depends: hi.my.name.is.ubik.kalm
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Минималистичные часы и погода на локскрине.
 Author: ubik
@@ -383,7 +383,7 @@ Maintainer: Dodikrepo
 Depends: xyz.royalapps.jellyfish
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Стильные цветные часы и погода для локскрина.
 Author: Justin Proulx
@@ -396,7 +396,7 @@ Maintainer: Dodikrepo
 Depends: me.nepeta.axon
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Компактная группировка уведомлений по иконкам.
 Author: Nepeta
@@ -409,7 +409,7 @@ Maintainer: Dodikrepo
 Depends: com.initwithframe.velvet2
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Настройка цвета, границ и стиля уведомлений.
 Author: initWithFrame
@@ -422,7 +422,7 @@ Maintainer: Dodikrepo
 Depends: com.junesiphone.lockpluspro
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Тысячи виджетов и тем для экрана блокировки.
 Author: June
@@ -435,7 +435,7 @@ Maintainer: Dodikrepo
 Depends: com.matchstic.xenhtml
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Widgets
 Description: Установка HTML-виджетов на рабочий стол.
 Author: Matchstic
@@ -448,7 +448,7 @@ Maintainer: Dodikrepo
 Depends: com.dgh0st.hswidgets
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Widgets
 Description: Добавление кастомных виджетов между иконками.
 Author: DGh0st
@@ -461,7 +461,7 @@ Maintainer: Dodikrepo
 Depends: com.irepo.boxy4
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Homescreen
 Description: Быстрая настройка расположения иконок жестами.
 Author: William Vabrinskas
@@ -474,7 +474,7 @@ Maintainer: Dodikrepo
 Depends: com.sharedroutine.springtomize5
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Полная настройка анимаций, папок и дока.
 Author: sharedRoutine
@@ -487,7 +487,7 @@ Maintainer: Dodikrepo
 Depends: com.p2kdev.floatingdockplus15
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Homescreen
 Description: Плавающий док как на iPad с режимом Split View.
 Author: P2KDev
@@ -500,7 +500,7 @@ Maintainer: Dodikrepo
 Depends: com.ichitaso.primalfolder2
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Homescreen
 Description: Открытие папок по свайпу и отображение первой иконки.
 Author: ichitaso
@@ -513,7 +513,7 @@ Maintainer: Dodikrepo
 Depends: com.nightwind.boldersreborn
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Homescreen
 Description: Полноэкранные и удобные папки на рабочем столе.
 Author: Nightwind
@@ -526,7 +526,7 @@ Maintainer: Dodikrepo
 Depends: com.jannikcrack.badgebar
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Homescreen
 Description: Замена кружков уведомлений на аккуратные полоски.
 Author: JannikCrack
@@ -539,7 +539,7 @@ Maintainer: Dodikrepo
 Depends: com.golddavid.colorbadges-new
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Homescreen
 Description: Окрашивание значков уведомлений в цвет иконки.
 Author: David Goldman
@@ -552,7 +552,7 @@ Maintainer: Dodikrepo
 Depends: com.twickd.ethan-whited.dopeconvos
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Messages
 Description: Полная кастомизация цветов и фонов в iMessage.
 Author: Ethan Whited
@@ -565,7 +565,7 @@ Maintainer: Dodikrepo
 Depends: com.cpdigitaldarkroom.barmoji
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Keyboard
 Description: Панель быстрого доступа к эмодзи под клавиатурой.
 Author: CPDigitalDarkroom
@@ -578,7 +578,7 @@ Maintainer: Dodikrepo
 Depends: com.udevs.dockx
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Keyboard
 Description: Кнопки копирования, вставки и отмены на клавиатуре.
 Author: udevs
@@ -591,7 +591,7 @@ Maintainer: Dodikrepo
 Depends: com.iky1e.swipeselection
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Keyboard
 Description: Перемещение курсора свайпом по клавиатуре.
 Author: Kyle Howells
@@ -604,7 +604,7 @@ Maintainer: Dodikrepo
 Depends: com.miro.shortmoji2
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Keyboard
 Description: Панель инструментов и эмодзи для клавиатуры.
 Author: MiRO92
@@ -617,7 +617,7 @@ Maintainer: Dodikrepo
 Depends: com.jontelang.snapper2.packix
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Скриншот выделенной области экрана поверх окон.
 Author: Jonathan Winger Lang
@@ -630,7 +630,7 @@ Maintainer: Dodikrepo
 Depends: com.jontelang.snapper3
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Умные скриншоты и распознавание текста с экрана.
 Author: Jonathan Winger Lang
@@ -643,7 +643,7 @@ Maintainer: Dodikrepo
 Depends: libactivator
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Назначение действий на кнопки, жесты и события.
 Author: Ryan Petrich
@@ -656,7 +656,7 @@ Maintainer: Dodikrepo
 Depends: net.tetherme.tetherme8
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Снятие ограничений на раздачу интернета.
 Author: Sam Bingner
@@ -669,7 +669,7 @@ Maintainer: Dodikrepo
 Depends: com.muirey03.cr4shed
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Подробные логи причин вылета приложений.
 Author: Muirey03
@@ -682,7 +682,7 @@ Maintainer: Dodikrepo
 Depends: com.cokepokes.appstoreplusplus
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Откат приложений в App Store на старые версии.
 Author: CokePokes
@@ -695,7 +695,7 @@ Maintainer: Dodikrepo
 Depends: com.tigisoftware.appdatamanager
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Резервное копирование и сброс данных приложений.
 Author: TIGI Software
@@ -708,7 +708,7 @@ Maintainer: Dodikrepo
 Depends: com.opa334.safariplus
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Менеджер загрузок и настройки браузера Safari.
 Author: opa334
@@ -721,7 +721,7 @@ Maintainer: Dodikrepo
 Depends: com.miro.uyou
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Блокировка рекламы, фон и скачивание видео в YouTube.
 Author: MiRO92
@@ -734,7 +734,7 @@ Maintainer: Dodikrepo
 Depends: com.galacticdev.isponsorblock
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Автопропуск рекламных интеграций в YouTube.
 Author: Galactic Dev
@@ -747,7 +747,7 @@ Maintainer: Dodikrepo
 Depends: com.ps.ytuhd
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Разблокировка качества 1440p и 4K в YouTube.
 Author: PoomSmart
@@ -760,7 +760,7 @@ Maintainer: Dodikrepo
 Depends: com.ps.returnyoutubedislike
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Возвращает счётчик дизлайков в YouTube.
 Author: PoomSmart
@@ -773,7 +773,7 @@ Maintainer: Dodikrepo
 Depends: com.julioverne.spotilife
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Отключение рекламы и снятие ограничений в Spotify.
 Author: julioverne
@@ -786,7 +786,7 @@ Maintainer: Dodikrepo
 Depends: me.alfhaily.rocket
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Social
 Description: Скачивание фото/видео и просмотр историй в Instagram.
 Author: Majd Alfhaily
@@ -799,7 +799,7 @@ Maintainer: Dodikrepo
 Depends: com.fouadraheb.watusi3
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Social
 Description: Расширенная приватность и функции для WhatsApp.
 Author: Fouad Raheb
@@ -812,7 +812,7 @@ Maintainer: Dodikrepo
 Depends: me.ahmedbafkir.dleasy
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Сохранение видео и фото из соцсетей в один тап.
 Author: AhmedBafkir
@@ -825,7 +825,7 @@ Maintainer: Dodikrepo
 Depends: com.ryannair05.mitsuhaforever
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Живой аудио-эквалайзер на локскрине и в плеере.
 Author: Ryan Nair
@@ -838,7 +838,7 @@ Maintainer: Dodikrepo
 Depends: com.golddavid.colorflow5
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Окрашивание плеера в цвета обложки трека.
 Author: David Goldman
@@ -851,7 +851,7 @@ Maintainer: Dodikrepo
 Depends: com.r333d.eqe
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Системный параметрический эквалайзер для наушников.
 Author: Reed Weichler
@@ -864,7 +864,7 @@ Maintainer: Dodikrepo
 Depends: com.gilshahar7.volumepercent
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Отображение точных процентов громкости на ползунке.
 Author: gilshahar7
@@ -877,7 +877,7 @@ Maintainer: Dodikrepo
 Depends: com.mtac.huddy
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Компактный индикатор громкости и звонка.
 Author: MTAC
@@ -890,7 +890,7 @@ Maintainer: Dodikrepo
 Depends: com.shiftcmdk.pencilchargingindicator
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Уведомления о зарядке в стиле Apple Pencil.
 Author: shiftcmdk
@@ -903,7 +903,7 @@ Maintainer: Dodikrepo
 Depends: com.spark.lowbatterybanner
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Заменяет окно 20% заряда на аккуратный баннер.
 Author: Spark
@@ -916,7 +916,7 @@ Maintainer: Dodikrepo
 Depends: com.spark.autounlockx
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Мгновенная разблокировка без свайпа вверх.
 Author: Spark
@@ -929,7 +929,7 @@ Maintainer: Dodikrepo
 Depends: com.giorgioiavicoli.passby
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Security
 Description: Автоввод пароля при подключении к домашнему Wi-Fi.
 Author: Giorgio Iavicoli
@@ -942,7 +942,7 @@ Maintainer: Dodikrepo
 Depends: net.limneos.bioprotectxs
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Security
 Description: Защита приложений и папок по Touch ID / Face ID.
 Author: Elias Limneos
@@ -955,7 +955,7 @@ Maintainer: Dodikrepo
 Depends: com.foxfort.checkl0ck
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Security
 Description: Работа Touch ID и пароля с checkra1n/palera1n.
 Author: FoxfortMobile
@@ -968,7 +968,7 @@ Maintainer: Dodikrepo
 Depends: com.creaturecoding.diskprobe
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Анализ занятого места на диске iPhone.
 Author: CreatureSurvive
@@ -981,7 +981,7 @@ Maintainer: Dodikrepo
 Depends: ru.domo.cocoatop64
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Диспетчер задач и процессов iOS.
 Author: Domo
@@ -994,7 +994,7 @@ Maintainer: Dodikrepo
 Depends: xyz.xninja.systeminfo
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Расширенная информация о батарее и железе.
 Author: ARX8x
@@ -1007,7 +1007,7 @@ Maintainer: Dodikrepo
 Depends: com.rbt.batterylife
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Точная ёмкость и циклы зарядки аккумулятора.
 Author: rbt
@@ -1020,7 +1020,7 @@ Maintainer: Dodikrepo
 Depends: com.rpetrich.powercuff
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Продвинутое энергосбережение процессора.
 Author: Ryan Petrich
@@ -1033,7 +1033,7 @@ Maintainer: Dodikrepo
 Depends: com.dpkg.cappd
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: System
 Description: Отключение лишних фоновых демонов для экономии заряда.
 Author: dpkg_
@@ -1046,7 +1046,7 @@ Maintainer: Dodikrepo
 Depends: com.marcosinghof.noslowanimations
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Ускорение всех системных анимаций iOS в 2 раза.
 Author: Marco Singhof
@@ -1059,7 +1059,7 @@ Maintainer: Dodikrepo
 Depends: me.nepeta.relocate
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Подмена GPS-геолокации для любого приложения.
 Author: Nepeta
@@ -1072,7 +1072,7 @@ Maintainer: Dodikrepo
 Depends: com.udevsharold.locsim
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Лёгкая симуляция координат на карте.
 Author: udevs
@@ -1085,7 +1085,7 @@ Maintainer: Dodikrepo
 Depends: net.limneos.audiorecorderxs
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Запись телефонных звонков и голосовых.
 Author: Elias Limneos
@@ -1098,7 +1098,7 @@ Maintainer: Dodikrepo
 Depends: net.limneos.callbarxs
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Компактная панель входящего вызова.
 Author: Elias Limneos
@@ -1111,7 +1111,7 @@ Maintainer: Dodikrepo
 Depends: com.niceios.nicebarx15
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Status Bar
 Description: Полная кастомизация статус-бара, часов и батареи.
 Author: NiceiOS
@@ -1124,7 +1124,7 @@ Maintainer: Dodikrepo
 Depends: com.p2kdev.waqt
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Status Bar
 Description: Отображение даты и секунд под часами.
 Author: P2KDev
@@ -1137,7 +1137,7 @@ Maintainer: Dodikrepo
 Depends: net.tateu.moorebarx13
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Status Bar
 Description: Иконки уведомлений прямо в статус-баре.
 Author: tateu
@@ -1150,7 +1150,7 @@ Maintainer: Dodikrepo
 Depends: com.spark.hidebarx
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Скрытие нижней полоски Home Bar.
 Author: Spark
@@ -1163,7 +1163,7 @@ Maintainer: Dodikrepo
 Depends: com.fpt.saw
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Убирает лишние пустые отступы внизу экрана.
 Author: Frozen Penguin
@@ -1176,7 +1176,7 @@ Maintainer: Dodikrepo
 Depends: xyz.royalapps.cleanhomescreen
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Homescreen
 Description: Скрытие подписей иконок и точек страниц.
 Author: Justin Proulx
@@ -1189,7 +1189,7 @@ Maintainer: Dodikrepo
 Depends: com.ladshyam.dots2
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Светящиеся точки уведомлений на выключенном экране.
 Author: ShyamLad
@@ -1202,7 +1202,7 @@ Maintainer: Dodikrepo
 Depends: com.spark.hyperion
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Always-On Display и световые индикаторы.
 Author: Spark
@@ -1215,7 +1215,7 @@ Maintainer: Dodikrepo
 Depends: com.anthopak.lastlook
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Плавный режим Always-On Display при блокировке.
 Author: Anthopak
@@ -1228,7 +1228,7 @@ Maintainer: Dodikrepo
 Depends: com.ginsu.gradi
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Media
 Description: Красивый градиентный плеер на экране блокировки.
 Author: Ginsu
@@ -1241,7 +1241,7 @@ Maintainer: Dodikrepo
 Depends: com.ginsu.kumquat
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Настройка положения виджета плеера на локскрине.
 Author: Ginsu
@@ -1254,7 +1254,7 @@ Maintainer: Dodikrepo
 Depends: com.kayoko.kayoko
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Utilities
 Description: Бесплатный менеджер истории буфера обмена.
 Author: ginsudev
@@ -1267,7 +1267,7 @@ Maintainer: Dodikrepo
 Depends: com.ginsu.dodo
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Lockscreen
 Description: Минималистичный экран блокировки с погодой.
 Author: Ginsu
@@ -1280,7 +1280,7 @@ Maintainer: Dodikrepo
 Depends: com.ginsu.ena
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Удобное переключение режимов звука.
 Author: Ginsu
@@ -1293,7 +1293,7 @@ Maintainer: Dodikrepo
 Depends: com.dcsyhi.zetsu
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Запуск приложений в плавающих окнах поверх экрана.
 Author: dcsyhi
@@ -1306,7 +1306,7 @@ Maintainer: Dodikrepo
 Depends: jp.akusio.milkyway4
 Filename: ./meta.deb
 Size: 486
-SHA256: 35e7db9b4e518562182eff7fb67e31a6818b1cfaa7ac9321b56aa601596c9a70
+SHA256: 91c0e24f93f7b4ec034c3c1a8e35570bfb00d7a3c98a0fce3e90459762012caf
 Section: Tweaks
 Description: Оконная многозадачность как на компьютере.
 Author: akusio
